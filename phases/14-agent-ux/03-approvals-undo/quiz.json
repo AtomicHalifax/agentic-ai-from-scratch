@@ -1,0 +1,78 @@
+{
+  "lesson": "03-approvals-undo",
+  "title": "Approvals & Undo",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "Which action needs approval before it happens?",
+      "options": [
+        "Editing a workspace file with a checkpoint",
+        "Sending an email to a customer",
+        "Reading a file",
+        "Searching the code"
+      ],
+      "correct": 1,
+      "explanation": "Irreversible actions need a person before, not after."
+    },
+    {
+      "stage": "check",
+      "question": "How is a refund undone?",
+      "options": [
+        "Delete the refund record",
+        "A compensating action: a new reversal entry, keeping both in the history",
+        "It can't be",
+        "Restore a checkpoint"
+      ],
+      "correct": 1,
+      "explanation": "Compensation adds records; it never erases them."
+    },
+    {
+      "stage": "check",
+      "question": "Someone edited notes.md after the agent did. What should undo do?",
+      "options": [
+        "Restore the agent's 'before' anyway",
+        "Detect the conflict by hash, refuse, and show what changed since",
+        "Delete the file",
+        "Merge silently"
+      ],
+      "correct": 1,
+      "explanation": "Restoring would destroy the person's work."
+    },
+    {
+      "stage": "check",
+      "question": "What must an approval card show?",
+      "options": [
+        "The model's summary of the action",
+        "The exact effect from real arguments, who's affected, the risk, and what undo is possible",
+        "Only the tool name",
+        "The prompt"
+      ],
+      "correct": 1,
+      "explanation": "Model summaries can hide the real effect (Phase 12)."
+    },
+    {
+      "stage": "check",
+      "question": "The email was sent. What does 'undo this run' say about it?",
+      "options": [
+        "Unsent",
+        "Can't be undone; offer a correction",
+        "Deleted",
+        "Nothing"
+      ],
+      "correct": 1,
+      "explanation": "One undo button must not pretend to recall an email."
+    },
+    {
+      "stage": "post",
+      "question": "How can you make an email briefly undoable?",
+      "options": [
+        "You can't",
+        "Hold it in an outbox for 30 s before sending, with Undo during that time",
+        "Encrypt it",
+        "Send it twice"
+      ],
+      "correct": 1,
+      "explanation": "A short delay turns some irreversible actions into reversible ones."
+    }
+  ]
+}

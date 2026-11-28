@@ -1,13 +1,14 @@
 # Contributing
 
-Thanks for helping build **Agentic AI from Scratch**. Most of the 163 lessons are planned but
-not written yet, so the most valuable contribution is a lesson.
+Thanks for helping build **Agentic AI from Scratch**. All 163 lessons are written, so the most
+valuable contributions are fixes, real-model results, and new interview questions.
 
 ## Ways to help
 
 | Contribution | How |
 |--------------|-----|
-| **Write a planned lesson** | Pick one from [ROADMAP.md](ROADMAP.md), open a "Lesson proposal" issue, follow [LESSON_TEMPLATE.md](LESSON_TEMPLATE.md) |
+| **Add real-model results** | Run a lesson's `--real` mode and propose its actual output, failures included |
+| **Propose a new lesson** | Open a "Lesson proposal" issue; follow [LESSON_TEMPLATE.md](LESSON_TEMPLATE.md) |
 | **Fix a lesson** | Typos, wrong claims, broken code. Small PRs are welcome without an issue |
 | **Report a bug** | Use the "Bug report" issue form; include the lesson id and your Python version |
 | **Suggest a lesson** | Open an issue describing the problem it solves and where it fits |

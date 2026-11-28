@@ -1,0 +1,78 @@
+{
+  "lesson": "02-showing-the-work-step-views",
+  "title": "Showing the Work: Step Views",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "What two questions should a step view answer quickly?",
+      "options": [
+        "Which model and which prompt",
+        "What did it change, and where did it go wrong",
+        "How many tokens and what cost",
+        "Which version and which region"
+      ],
+      "correct": 1,
+      "explanation": "People check results and debug failures."
+    },
+    {
+      "stage": "check",
+      "question": "Which calls must never be grouped together?",
+      "options": [
+        "Successful reads",
+        "Side effects (edits, commands, messages) and failures",
+        "Searches",
+        "List calls"
+      ],
+      "correct": 1,
+      "explanation": "Each side effect may need checking or undoing; failures are what debuggers look for."
+    },
+    {
+      "stage": "check",
+      "question": "Three identical bash calls (two timeouts, one success) become…",
+      "options": [
+        "Three rows",
+        "One row with a note: failed 2×, then succeeded",
+        "Nothing: success is enough",
+        "Two rows"
+      ],
+      "correct": 1,
+      "explanation": "Fold retries, but keep them visible."
+    },
+    {
+      "stage": "check",
+      "question": "Why escape all trace text in the HTML view?",
+      "options": [
+        "Style",
+        "Tool output and messages are untrusted; unescaped they can run script in your UI",
+        "Performance",
+        "Accessibility"
+      ],
+      "correct": 1,
+      "explanation": "A file containing <img onerror=...> would execute."
+    },
+    {
+      "stage": "check",
+      "question": "Where do raw arguments and full outputs belong?",
+      "options": [
+        "Top of every row",
+        "Behind an expander: one click away",
+        "Nowhere",
+        "In a separate app"
+      ],
+      "correct": 1,
+      "explanation": "Progressive disclosure: summary first, detail on demand."
+    },
+    {
+      "stage": "post",
+      "question": "How would you test whether your step view works?",
+      "options": [
+        "Count rows",
+        "Ask people what the agent changed and where time went, and time their answers against the raw trace",
+        "Check the CSS",
+        "Measure HTML size"
+      ],
+      "correct": 1,
+      "explanation": "A view is good if people answer correctly and fast."
+    }
+  ]
+}

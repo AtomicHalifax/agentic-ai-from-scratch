@@ -1,0 +1,78 @@
+{
+  "lesson": "09-rate-limits-backpressure",
+  "title": "Rate Limits & Backpressure",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "The provider allows 60 requests per minute. Can a smarter client finish 300 requests in one minute?",
+      "options": [
+        "Yes, with parallelism",
+        "No: the limit bounds throughput whatever the client does",
+        "Yes, with retries",
+        "Yes, with smaller prompts"
+      ],
+      "correct": 1,
+      "explanation": "Client strategy changes waste and waiting, not the ceiling."
+    },
+    {
+      "stage": "check",
+      "question": "Naive retries made 223,882 calls for 300 answers. What made exactly 300?",
+      "options": [
+        "Backoff",
+        "A client-side token bucket matching the provider's limits",
+        "AIMD",
+        "A bigger queue"
+      ],
+      "correct": 1,
+      "explanation": "Send only what will be accepted."
+    },
+    {
+      "stage": "check",
+      "question": "Why did per-request backoff still make ~25,000 calls?",
+      "options": [
+        "A bug",
+        "Each request backed off independently, so retries still arrived in a herd",
+        "Retry-After was ignored",
+        "The limits changed"
+      ],
+      "correct": 1,
+      "explanation": "Uncoordinated backoff doesn't stop a thundering herd."
+    },
+    {
+      "stage": "check",
+      "question": "Limits are unknown. Which approach finds them on its own?",
+      "options": [
+        "Fixed concurrency",
+        "AIMD: add on success, halve on 429",
+        "Retry forever",
+        "Exponential backoff only"
+      ],
+      "correct": 1,
+      "explanation": "Additive increase, multiplicative decrease adapts to the limit."
+    },
+    {
+      "stage": "check",
+      "question": "With a bounded queue of 20, accepted requests waited 2 s at p50 instead of 77 s. What happened to the rest?",
+      "options": [
+        "They were lost silently",
+        "They got an immediate 429 + Retry-After from our API",
+        "They waited longer",
+        "They went to another provider"
+      ],
+      "correct": 1,
+      "explanation": "Backpressure: a fast no instead of a slow maybe."
+    },
+    {
+      "stage": "post",
+      "question": "Ten workers each run a token bucket set to the full provider limit. Result?",
+      "options": [
+        "Perfect",
+        "Ten times over the limit: limiters must be shared or split",
+        "Lower latency",
+        "Nothing changes"
+      ],
+      "correct": 1,
+      "explanation": "Per-process limiters multiply your real rate."
+    }
+  ]
+}

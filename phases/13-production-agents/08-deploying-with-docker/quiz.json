@@ -1,0 +1,78 @@
+{
+  "lesson": "08-deploying-with-docker",
+  "title": "Deploying with Docker",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "Where should the agent's API key come from in production?",
+      "options": [
+        "An ENV line in the Dockerfile",
+        "The image's filesystem",
+        "Injected at run time from a secrets store or the platform",
+        "The git repo"
+      ],
+      "correct": 2,
+      "explanation": "Secrets in image layers are readable by anyone with the image."
+    },
+    {
+      "stage": "check",
+      "question": "Why use exec-form CMD [\"python\", \"app.py\"]?",
+      "options": [
+        "It's shorter",
+        "Python becomes PID 1 and receives SIGTERM directly, so it can drain",
+        "It's required by Docker",
+        "It's faster to start"
+      ],
+      "correct": 1,
+      "explanation": "With shell form, /bin/sh may swallow the signal."
+    },
+    {
+      "stage": "check",
+      "question": "The app drains for up to 25 s. What must stop_grace_period be?",
+      "options": [
+        "10 s",
+        "25 s",
+        "Longer than 25 s, e.g. 30 s",
+        "It doesn't matter"
+      ],
+      "correct": 2,
+      "explanation": "Otherwise the platform SIGKILLs the process mid-drain."
+    },
+    {
+      "stage": "check",
+      "question": "With a 1 s grace and a 2 s run in flight, what happened in the drill?",
+      "options": [
+        "The run finished",
+        "The run was cut off, the client saw the connection drop, and the process exited 1",
+        "Nothing",
+        "The run restarted"
+      ],
+      "correct": 1,
+      "explanation": "A too-short grace period kills agents mid-task."
+    },
+    {
+      "stage": "check",
+      "question": "Why does load_config report every problem at once?",
+      "options": [
+        "To be verbose",
+        "A broken deploy shows all its config errors in one log line instead of one per restart",
+        "It's faster",
+        "Docker requires it"
+      ],
+      "correct": 1,
+      "explanation": "Fail fast, and fail informatively."
+    },
+    {
+      "stage": "post",
+      "question": "Runs regularly take 10 minutes. How should deploys avoid killing them?",
+      "options": [
+        "Set a 15-minute grace period",
+        "Run them on a queue with durable execution, so a stopped worker's job resumes elsewhere",
+        "Never deploy",
+        "Use bigger containers"
+      ],
+      "correct": 1,
+      "explanation": "Long work belongs off the request path, with leases and journals."
+    }
+  ]
+}

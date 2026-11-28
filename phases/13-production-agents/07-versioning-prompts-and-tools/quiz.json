@@ -1,0 +1,78 @@
+{
+  "lesson": "07-versioning-prompts-and-tools",
+  "title": "Versioning Prompts and Tools",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "Support asks which prompt produced yesterday's bad answer. What makes that answerable?",
+      "options": [
+        "Logs of the answer",
+        "Every run records a release manifest: model, prompt hash and tool versions",
+        "The git history",
+        "Asking the model"
+      ],
+      "correct": 1,
+      "explanation": "Pin and record the exact combination for every run."
+    },
+    {
+      "stage": "check",
+      "question": "Renaming the parameter `amount` to `amount_cents` is which bump?",
+      "options": [
+        "patch",
+        "minor",
+        "major",
+        "none"
+      ],
+      "correct": 2,
+      "explanation": "Existing calls no longer validate: a breaking change."
+    },
+    {
+      "stage": "check",
+      "question": "Adding an optional `notify` parameter is…",
+      "options": [
+        "major",
+        "minor",
+        "patch",
+        "none"
+      ],
+      "correct": 1,
+      "explanation": "Old calls still work; new ones can do more."
+    },
+    {
+      "stage": "check",
+      "question": "Refund 2.0.0 passed the eval suite. What caught that it breaks production?",
+      "options": [
+        "Nothing",
+        "Replaying recorded production tool calls against the new schema",
+        "The model",
+        "Semver alone"
+      ],
+      "correct": 1,
+      "explanation": "Evals cover what they test; replay covers what real traffic does."
+    },
+    {
+      "stage": "check",
+      "question": "The 'be concise' prompt passed replay but was blocked. By what?",
+      "options": [
+        "Schema checks",
+        "The eval gate: it stopped citing policy clauses and promised a delivery date",
+        "A linter",
+        "The model provider"
+      ],
+      "correct": 1,
+      "explanation": "Prompt edits change behaviour without changing schemas; evals catch that."
+    },
+    {
+      "stage": "post",
+      "question": "A first eval run scored the original prompt at 67%. What should you do before trusting the gate?",
+      "options": [
+        "Trust it",
+        "Check the eval against a known-good baseline; here the stand-in model had a case-sensitivity bug",
+        "Lower the threshold",
+        "Delete the failing task"
+      ],
+      "correct": 1,
+      "explanation": "A gate is only as good as its evals; sanity-check them."
+    }
+  ]
+}

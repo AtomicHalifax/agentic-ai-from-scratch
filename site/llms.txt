@@ -1,6 +1,6 @@
 # Agentic AI from Scratch
 
-> Build AI agents from a raw while-loop and an HTTP call, before a single framework gets imported. 16 phases, 163 lessons (145 live), Python and TypeScript, free and open source (MIT).
+> Build AI agents from a raw while-loop and an HTTP call, before a single framework gets imported. 16 phases, 163 lessons (163 live), Python and TypeScript, free and open source (MIT).
 
 Source: https://github.com/Ramakm/agentic-ai-from-scratch
 Site: https://agentic-ai-from-scratch.vercel.app/
@@ -214,29 +214,29 @@ The agent threat model. Prompt injection, exfiltration, least privilege, sandbox
 
 Durable execution, queues, caching, routing, cost control, versioning, and incident playbooks.
 
-- 13.01 From notebook to service (45 min) [planned]
-- 13.02 Durable execution (55 min) [planned]
-- 13.03 Queues, workers & long jobs (50 min) [planned]
-- 13.04 Prompt caching & latency (45 min) [planned]
-- 13.05 Cost control at scale (40 min) [planned]
-- 13.06 Model routing & fallbacks (45 min) [planned]
-- 13.07 Versioning prompts and tools (40 min) [planned]
-- 13.08 Deploying with Docker (45 min) [planned]
-- 13.09 Rate limits & backpressure (40 min) [planned]
-- 13.10 Incident playbooks (35 min) [planned]
+- 13.01 From notebook to service (45 min): https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/01-from-notebook-to-service/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/13-production-agents/01-from-notebook-to-service/docs/en.md
+- 13.02 Durable execution (55 min): https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/02-durable-execution/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/13-production-agents/02-durable-execution/docs/en.md
+- 13.03 Queues, workers & long jobs (50 min): https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/03-queues-workers-long-jobs/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/13-production-agents/03-queues-workers-long-jobs/docs/en.md
+- 13.04 Prompt caching & latency (45 min): https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/04-prompt-caching-latency/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/13-production-agents/04-prompt-caching-latency/docs/en.md
+- 13.05 Cost control at scale (40 min): https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/05-cost-control-at-scale/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/13-production-agents/05-cost-control-at-scale/docs/en.md
+- 13.06 Model routing & fallbacks (45 min): https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/06-model-routing-fallbacks/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/13-production-agents/06-model-routing-fallbacks/docs/en.md
+- 13.07 Versioning prompts and tools (40 min): https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/07-versioning-prompts-and-tools/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/13-production-agents/07-versioning-prompts-and-tools/docs/en.md
+- 13.08 Deploying with Docker (45 min): https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/08-deploying-with-docker/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/13-production-agents/08-deploying-with-docker/docs/en.md
+- 13.09 Rate limits & backpressure (40 min): https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/09-rate-limits-backpressure/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/13-production-agents/09-rate-limits-backpressure/docs/en.md
+- 13.10 Incident playbooks (35 min): https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/10-incident-playbooks/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/13-production-agents/10-incident-playbooks/docs/en.md
 
 ## Phase 14: Agent UX & Interfaces
 
 Streaming step views, approvals and undo, voice, background agents, and the design of trust.
 
-- 14.01 Streaming UIs for agents (45 min) [planned]
-- 14.02 Showing the work: step views (40 min) [planned]
-- 14.03 Approvals & undo (40 min) [planned]
-- 14.04 Chat is not the only interface (35 min) [planned]
-- 14.05 Voice agents (55 min) [planned]
-- 14.06 Background agents & notifications (40 min) [planned]
-- 14.07 Generative UI (45 min) [planned]
-- 14.08 Trust and explainability (35 min) [planned]
+- 14.01 Streaming UIs for agents (45 min): https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/01-streaming-uis-for-agents/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/14-agent-ux/01-streaming-uis-for-agents/docs/en.md
+- 14.02 Showing the work: step views (40 min): https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/02-showing-the-work-step-views/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/14-agent-ux/02-showing-the-work-step-views/docs/en.md
+- 14.03 Approvals & undo (40 min): https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/03-approvals-undo/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/14-agent-ux/03-approvals-undo/docs/en.md
+- 14.04 Chat is not the only interface (35 min): https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/04-chat-is-not-the-only-interface/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/14-agent-ux/04-chat-is-not-the-only-interface/docs/en.md
+- 14.05 Voice agents (55 min): https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/05-voice-agents/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/14-agent-ux/05-voice-agents/docs/en.md
+- 14.06 Background agents & notifications (40 min): https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/06-background-agents-notifications/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/14-agent-ux/06-background-agents-notifications/docs/en.md
+- 14.07 Generative UI (45 min): https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/07-generative-ui/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/14-agent-ux/07-generative-ui/docs/en.md
+- 14.08 Trust and explainability (35 min): https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/08-trust-and-explainability/ | raw: https://raw.githubusercontent.com/Ramakm/agentic-ai-from-scratch/main/phases/14-agent-ux/08-trust-and-explainability/docs/en.md
 
 ## Phase 15: Capstone: Your Own Agent Harness
 

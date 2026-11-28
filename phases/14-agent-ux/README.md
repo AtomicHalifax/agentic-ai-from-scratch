@@ -3,18 +3,18 @@
 
 > Streaming step views, approvals and undo, voice, background agents, and the design of trust.
 
-**Status:** □ planned · **Lessons:** 0 of 8 live · **Time:** ~6 hours
+**Status:** ■ complete · **Lessons:** 8 of 8 live · **Time:** ~6 hours
 
 | # | Lesson | Type | Time |
 |---|--------|------|------|
-| 14.01 | Streaming UIs for agents | planned | 45 min |
-| 14.02 | Showing the work: step views | planned | 40 min |
-| 14.03 | Approvals & undo | planned | 40 min |
-| 14.04 | Chat is not the only interface | planned | 35 min |
-| 14.05 | Voice agents | planned | 55 min |
-| 14.06 | Background agents & notifications | planned | 40 min |
-| 14.07 | Generative UI | planned | 45 min |
-| 14.08 | Trust and explainability | planned | 35 min |
+| 14.01 | [Streaming UIs for agents](01-streaming-uis-for-agents/docs/en.md) | Build | 45 min |
+| 14.02 | [Showing the work: step views](02-showing-the-work-step-views/docs/en.md) | Build | 40 min |
+| 14.03 | [Approvals & undo](03-approvals-undo/docs/en.md) | Build | 40 min |
+| 14.04 | [Chat is not the only interface](04-chat-is-not-the-only-interface/docs/en.md) | Build | 35 min |
+| 14.05 | [Voice agents](05-voice-agents/docs/en.md) | Build | 55 min |
+| 14.06 | [Background agents & notifications](06-background-agents-notifications/docs/en.md) | Build | 40 min |
+| 14.07 | [Generative UI](07-generative-ui/docs/en.md) | Build | 45 min |
+| 14.08 | [Trust and explainability](08-trust-and-explainability/docs/en.md) | Build | 35 min |
 
 Every live lesson folder has `docs/en.md`, runnable `code/` with tests, a `quiz.json`, and an artifact in `outputs/`.
 Want to write a planned lesson? See [CONTRIBUTING.md](../../CONTRIBUTING.md) and [LESSON_TEMPLATE.md](../../LESSON_TEMPLATE.md).

@@ -1,0 +1,78 @@
+{
+  "lesson": "05-voice-agents",
+  "title": "Voice Agents",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "Which contributes most to the gap before a voice agent replies?",
+      "options": [
+        "TTS speed",
+        "Waiting to be sure the user has finished (end of turn)",
+        "Network",
+        "Logging"
+      ],
+      "correct": 1,
+      "explanation": "In the demo, end-of-turn wait was the biggest single item."
+    },
+    {
+      "stage": "check",
+      "question": "A 300 ms silence threshold with a 460 ms thinking pause…",
+      "options": [
+        "Works well",
+        "Cuts the user off mid-sentence",
+        "Is too slow",
+        "Has no effect"
+      ],
+      "correct": 1,
+      "explanation": "Too short a threshold treats pauses as the end of the turn."
+    },
+    {
+      "stage": "check",
+      "question": "Why speak sentence by sentence?",
+      "options": [
+        "Better audio quality",
+        "TTS starts on the first complete sentence instead of after the whole reply",
+        "Fewer tokens",
+        "Lower cost"
+      ],
+      "correct": 1,
+      "explanation": "880 ms vs 1480 ms to first audio in the demo."
+    },
+    {
+      "stage": "check",
+      "question": "Why require ~200 ms of continuous speech before barge-in?",
+      "options": [
+        "To be polite",
+        "So echo and short noises like coughs don't stop the agent",
+        "To save CPU",
+        "STT needs it"
+      ],
+      "correct": 1,
+      "explanation": "Only real speech should interrupt."
+    },
+    {
+      "stage": "check",
+      "question": "After a barge-in, what goes into the assistant's history?",
+      "options": [
+        "The full planned reply",
+        "Only the words actually played, marked as interrupted",
+        "Nothing",
+        "The user's words"
+      ],
+      "correct": 1,
+      "explanation": "Otherwise the model believes it said things the user never heard."
+    },
+    {
+      "stage": "post",
+      "question": "How can you shorten end-of-turn waits without cutting people off?",
+      "options": [
+        "Lower the threshold",
+        "Add semantic endpointing: wait longer after trailing words like 'and' or 'to'",
+        "Speak faster",
+        "Use a bigger model"
+      ],
+      "correct": 1,
+      "explanation": "What was said helps decide whether they've finished."
+    }
+  ]
+}

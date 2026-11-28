@@ -1,0 +1,78 @@
+{
+  "lesson": "08-trust-and-explainability",
+  "title": "Trust and Explainability",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "An answer cites a real policy page. Does that make it trustworthy?",
+      "options": [
+        "Yes",
+        "Only if the cited passage actually says the claim",
+        "Only if it's recent",
+        "Only if it's long"
+      ],
+      "correct": 1,
+      "explanation": "A real citation to a passage that doesn't support the claim is worse than none."
+    },
+    {
+      "stage": "check",
+      "question": "Why verify against a single sentence, not the whole passage?",
+      "options": [
+        "Speed",
+        "Words from one sentence and a number from another can 'support' a claim neither makes",
+        "Sentences are shorter",
+        "Passages are private"
+      ],
+      "correct": 1,
+      "explanation": "That's how 'unused items… 30 days' slipped through the first version."
+    },
+    {
+      "stage": "check",
+      "question": "What does expected calibration error measure?",
+      "options": [
+        "Accuracy",
+        "The average gap between stated confidence and actual accuracy, weighted by band size",
+        "Latency",
+        "Token use"
+      ],
+      "correct": 1,
+      "explanation": "Calibrated means 'answers marked 90% are right about 90% of the time'."
+    },
+    {
+      "stage": "check",
+      "question": "Why fit the calibration on one half and measure on the other?",
+      "options": [
+        "To save time",
+        "Measuring on the data you fitted on overstates how well it works",
+        "It's required",
+        "To double the data"
+      ],
+      "correct": 1,
+      "explanation": "Held-out evaluation keeps you honest."
+    },
+    {
+      "stage": "check",
+      "question": "The 0.97+ band mapped to 85%, below the 0.93+ band's 89%. Why?",
+      "options": [
+        "A bug",
+        "Noise from ~80 answers per band; isotonic regression would enforce monotonicity",
+        "The agent is random",
+        "Bins are wrong"
+      ],
+      "correct": 1,
+      "explanation": "Small samples make binned mappings jumpy."
+    },
+    {
+      "stage": "post",
+      "question": "Calibrated confidence for an answer is 50%; your target accuracy for shown answers is 85%. What should the agent do?",
+      "options": [
+        "Answer anyway",
+        "Abstain and hand over to a person, saying why",
+        "Raise its stated confidence",
+        "Answer with a disclaimer only"
+      ],
+      "correct": 1,
+      "explanation": "Selective answering: below the threshold, abstain."
+    }
+  ]
+}

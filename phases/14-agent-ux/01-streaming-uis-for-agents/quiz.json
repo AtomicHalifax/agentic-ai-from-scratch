@@ -1,0 +1,78 @@
+{
+  "lesson": "01-streaming-uis-for-agents",
+  "title": "Streaming UIs for Agents",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "An agent run takes 30 s, mostly waiting on tools. Streaming only the final answer's tokens means…",
+      "options": [
+        "The user sees progress immediately",
+        "The user still stares at a spinner for most of the run",
+        "It's faster overall",
+        "Tools run in parallel"
+      ],
+      "correct": 1,
+      "explanation": "Stream events for tool calls and steps, not just answer tokens."
+    },
+    {
+      "stage": "check",
+      "question": "Why does the server stream from an append-only event log?",
+      "options": [
+        "It's faster",
+        "It supports resume, late joiners and reloads, and the agent never waits for the client",
+        "SSE requires it",
+        "To save memory"
+      ],
+      "correct": 1,
+      "explanation": "The log decouples the run from any one connection."
+    },
+    {
+      "stage": "check",
+      "question": "A client reconnects with Last-Event-ID: 6. What should it receive?",
+      "options": [
+        "Everything from the start",
+        "Events 7 onwards: no duplicates, no gaps",
+        "Only the next event",
+        "An error"
+      ],
+      "correct": 1,
+      "explanation": "That's the resume contract the demo verified: 40 of 40 events."
+    },
+    {
+      "stage": "check",
+      "question": "What are ': keep-alive' lines for?",
+      "options": [
+        "Data",
+        "Comments that keep idle proxies from closing the connection",
+        "Authentication",
+        "Compression"
+      ],
+      "correct": 1,
+      "explanation": "Clients ignore comments; proxies see traffic."
+    },
+    {
+      "stage": "check",
+      "question": "The client disconnects mid-run. What should happen to the run?",
+      "options": [
+        "Cancel it",
+        "It continues; the client can come back and resume",
+        "Restart it",
+        "Pause it"
+      ],
+      "correct": 1,
+      "explanation": "A dropped connection must never cancel or restart work."
+    },
+    {
+      "stage": "post",
+      "question": "When would you choose WebSockets over SSE for an agent UI?",
+      "options": [
+        "Always",
+        "When the client must also send during the run, such as approvals or cancel",
+        "Never",
+        "For smaller payloads"
+      ],
+      "correct": 1,
+      "explanation": "SSE is one-way; WebSockets are two-way. Or keep inputs on separate POST endpoints."
+    }
+  ]
+}

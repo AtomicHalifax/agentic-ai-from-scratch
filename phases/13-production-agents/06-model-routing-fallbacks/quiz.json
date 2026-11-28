@@ -1,0 +1,78 @@
+{
+  "lesson": "06-model-routing-fallbacks",
+  "title": "Model Routing & Fallbacks",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "Provider A is down for three minutes. What does adding retries alone do?",
+      "options": [
+        "Fixes it",
+        "Mostly waits for the outage more slowly; success barely improves",
+        "Makes it worse in every way",
+        "Switches providers"
+      ],
+      "correct": 1,
+      "explanation": "Retries help transient errors, not outages. Fail over instead."
+    },
+    {
+      "stage": "check",
+      "question": "Which error should never be retried?",
+      "options": [
+        "429",
+        "503",
+        "504",
+        "400"
+      ],
+      "correct": 3,
+      "explanation": "A 400 means the request itself is wrong; retrying anywhere repeats the same failure."
+    },
+    {
+      "stage": "check",
+      "question": "What does an open circuit breaker do?",
+      "options": [
+        "Retries faster",
+        "Skips the failing provider for a while, then lets one probe through",
+        "Shuts down the service",
+        "Raises prices"
+      ],
+      "correct": 1,
+      "explanation": "It stops wasting time and calls on a dependency known to be failing."
+    },
+    {
+      "stage": "check",
+      "question": "Routing easy tasks to the small model cut cost by a third and dropped correctness one point. What recovered it?",
+      "options": [
+        "More retries",
+        "A cascade: validate the small model's answer and escalate failures to a large model",
+        "A bigger router",
+        "Lower temperature"
+      ],
+      "correct": 1,
+      "explanation": "Check cheap answers; escalate the ones that fail the check."
+    },
+    {
+      "stage": "check",
+      "question": "Before relying on provider B as a fallback, you should…",
+      "options": [
+        "Nothing: it's the same API",
+        "Run your eval suite against it: tool-call formats and behaviour differ between models",
+        "Lower its timeout",
+        "Disable the breaker"
+      ],
+      "correct": 1,
+      "explanation": "An untested fallback is a second outage waiting to happen."
+    },
+    {
+      "stage": "post",
+      "question": "The demo's router misroutes some hard tasks that look easy. Long-term fix?",
+      "options": [
+        "Remove routing",
+        "Log features and outcomes, and learn a router whose correctness is measured per route",
+        "Route everything to small",
+        "Use longer prompts"
+      ],
+      "correct": 1,
+      "explanation": "Measure correctness per route, and improve the router from data."
+    }
+  ]
+}

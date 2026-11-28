@@ -138,6 +138,24 @@
   <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/12-safety-and-security/09-human-in-the-loop-design/</loc><priority>0.8</priority></url>
   <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/12-safety-and-security/10-red-teaming-your-agent/</loc><priority>0.8</priority></url>
   <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/12-safety-and-security/11-audit-logs/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/01-from-notebook-to-service/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/02-durable-execution/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/03-queues-workers-long-jobs/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/04-prompt-caching-latency/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/05-cost-control-at-scale/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/06-model-routing-fallbacks/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/07-versioning-prompts-and-tools/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/08-deploying-with-docker/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/09-rate-limits-backpressure/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/13-production-agents/10-incident-playbooks/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/01-streaming-uis-for-agents/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/02-showing-the-work-step-views/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/03-approvals-undo/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/04-chat-is-not-the-only-interface/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/05-voice-agents/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/06-background-agents-notifications/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/07-generative-ui/</loc><priority>0.8</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/14-agent-ux/08-trust-and-explainability/</loc><priority>0.8</priority></url>
   <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/15-capstone-agent-harness/01-why-build-a-harness/</loc><priority>0.8</priority></url>
   <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/15-capstone-agent-harness/02-the-core-loop-tool-registry/</loc><priority>0.8</priority></url>
   <url><loc>https://agentic-ai-from-scratch.vercel.app/lessons/15-capstone-agent-harness/03-memory-context-manager/</loc><priority>0.8</priority></url>

@@ -1,0 +1,78 @@
+{
+  "lesson": "07-generative-ui",
+  "title": "Generative UI",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "What should a model output for generative UI?",
+      "options": [
+        "HTML",
+        "A JSON component tree from an allowed catalog",
+        "JavaScript",
+        "CSS"
+      ],
+      "correct": 1,
+      "explanation": "The model chooses components; your code renders them."
+    },
+    {
+      "stage": "check",
+      "question": "Escaping text at render time is not enough to stop which attack?",
+      "options": [
+        "<script> in a title",
+        "A javascript: URL in a link",
+        "<img onerror> in a cell",
+        "HTML in a label"
+      ],
+      "correct": 1,
+      "explanation": "An escaped javascript: URL is still a working link; validate URLs."
+    },
+    {
+      "stage": "check",
+      "question": "A button with action 'delete_account' arrives. What happens?",
+      "options": [
+        "It renders",
+        "Validation rejects it: the action isn't on the allow-list; the page falls back to text",
+        "It's escaped",
+        "It asks the user"
+      ],
+      "correct": 1,
+      "explanation": "Actions come from an allow-list your client maps to handlers."
+    },
+    {
+      "stage": "check",
+      "question": "llama3.2 wrapped its tree in {\"card\": {...}}. The fix added was…",
+      "options": [
+        "Accept any shape",
+        "Unwrap only a single key whose value is a component of that type, then validate strictly",
+        "Retry until it works",
+        "Switch models"
+      ],
+      "correct": 1,
+      "explanation": "Narrow normalisation; nothing is loosened, and a test proves a wrapped attack still fails."
+    },
+    {
+      "stage": "check",
+      "question": "The real model's spec rendered, with an empty table and prices in $. What does that show?",
+      "options": [
+        "Validation failed",
+        "Valid isn't the same as good: quality needs evals",
+        "The renderer is wrong",
+        "The catalog is too strict"
+      ],
+      "correct": 1,
+      "explanation": "Validation keeps the page safe; evals make it right."
+    },
+    {
+      "stage": "post",
+      "question": "What should happen when a spec fails validation?",
+      "options": [
+        "Show an error page",
+        "Fall back to escaped plain text, so the answer degrades instead of breaking",
+        "Retry forever",
+        "Render what parsed"
+      ],
+      "correct": 1,
+      "explanation": "Never break or endanger the page because of a bad spec."
+    }
+  ]
+}

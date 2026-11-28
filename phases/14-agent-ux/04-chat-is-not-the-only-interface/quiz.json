@@ -1,0 +1,78 @@
+{
+  "lesson": "04-chat-is-not-the-only-interface",
+  "title": "Chat Is Not the Only Interface",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "Support staff run the same refund task 200 times a day with known inputs. Best surface?",
+      "options": [
+        "Chat",
+        "A form generated from the agent's input schema",
+        "Voice",
+        "Batch"
+      ],
+      "correct": 1,
+      "explanation": "Known inputs → form: no clarifying questions, errors caught up front."
+    },
+    {
+      "stage": "check",
+      "question": "What lets one agent sit behind chat, form, event and batch surfaces?",
+      "options": [
+        "A bigger model",
+        "A typed contract: an input schema and an output type",
+        "A framework",
+        "Prompt templates"
+      ],
+      "correct": 1,
+      "explanation": "The contract is shared by every surface."
+    },
+    {
+      "stage": "check",
+      "question": "The form rejected 'forty' as an amount. When?",
+      "options": [
+        "After the model ran",
+        "Before the agent ran, by schema validation",
+        "Never",
+        "At payment time"
+      ],
+      "correct": 1,
+      "explanation": "Validate before you spend a model call."
+    },
+    {
+      "stage": "check",
+      "question": "For the event-triggered surface, which metric measures draft quality?",
+      "options": [
+        "Tokens per draft",
+        "Accept/edit/reject rate",
+        "Latency",
+        "Number of tickets"
+      ],
+      "correct": 1,
+      "explanation": "People's decisions on drafts are a direct quality signal."
+    },
+    {
+      "stage": "check",
+      "question": "Row 3 of the batch is invalid. What should happen?",
+      "options": [
+        "The whole batch fails",
+        "Row 3 reports an error; every other row still runs",
+        "The batch retries",
+        "Row 3 is skipped silently"
+      ],
+      "correct": 1,
+      "explanation": "One bad row must never sink the batch."
+    },
+    {
+      "stage": "post",
+      "question": "When is chat still the right interface?",
+      "options": [
+        "Never",
+        "When the goal is unclear and emerges in conversation",
+        "Always",
+        "Only on mobile"
+      ],
+      "correct": 1,
+      "explanation": "Chat is for exploration; other surfaces for known, repeated or arriving work."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "lesson": "06-background-agents-notifications",
+  "title": "Background Agents & Notifications",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "Which state should never trigger a push notification?",
+      "options": [
+        "needs_input",
+        "failed",
+        "progress",
+        "done with a deadline"
+      ],
+      "correct": 2,
+      "explanation": "Progress belongs in the app; nobody needs to act."
+    },
+    {
+      "stage": "check",
+      "question": "An approval is needed at 23:50 with a deadline today. What does the policy do?",
+      "options": [
+        "Defer to 08:00",
+        "Push now: the deadline justifies waking someone",
+        "Drop it",
+        "Add it to the digest"
+      ],
+      "correct": 1,
+      "explanation": "Quiet hours have explicit exceptions."
+    },
+    {
+      "stage": "check",
+      "question": "Why are 'done' events sent as a digest?",
+      "options": [
+        "Email is cheaper",
+        "Good news can wait and be grouped, so people aren't buzzed for each completion",
+        "Pushes don't work",
+        "Digests are faster"
+      ],
+      "correct": 1,
+      "explanation": "Fewer, more useful notifications keep people from muting the agent."
+    },
+    {
+      "stage": "check",
+      "question": "Why sign the timestamp along with the body?",
+      "options": [
+        "Speed",
+        "So an old signature can't be reused with a fresh timestamp; with a tolerance window, it blocks replays",
+        "Compression",
+        "It's required by HTTP"
+      ],
+      "correct": 1,
+      "explanation": "Timestamp plus body under one HMAC."
+    },
+    {
+      "stage": "check",
+      "question": "A retried webhook arrives with an event id already processed. The receiver should…",
+      "options": [
+        "Return 400",
+        "Return 200 and not process it again",
+        "Process it again",
+        "Return 500"
+      ],
+      "correct": 1,
+      "explanation": "A duplicate is a success that already happened; a 400 could make the sender think it failed."
+    },
+    {
+      "stage": "post",
+      "question": "Users have muted the agent's notifications. What does that tell you?",
+      "options": [
+        "Users are wrong",
+        "The policy sends too much or the wrong things; fix the policy",
+        "Add more channels",
+        "Raise priority"
+      ],
+      "correct": 1,
+      "explanation": "If people mute it, the policy is wrong."
+    }
+  ]
+}

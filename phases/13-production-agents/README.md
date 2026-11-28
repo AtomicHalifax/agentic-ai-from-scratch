@@ -3,20 +3,20 @@
 
 > Durable execution, queues, caching, routing, cost control, versioning, and incident playbooks.
 
-**Status:** □ planned · **Lessons:** 0 of 10 live · **Time:** ~7 hours
+**Status:** ■ complete · **Lessons:** 10 of 10 live · **Time:** ~7 hours
 
 | # | Lesson | Type | Time |
 |---|--------|------|------|
-| 13.01 | From notebook to service | planned | 45 min |
-| 13.02 | Durable execution | planned | 55 min |
-| 13.03 | Queues, workers & long jobs | planned | 50 min |
-| 13.04 | Prompt caching & latency | planned | 45 min |
-| 13.05 | Cost control at scale | planned | 40 min |
-| 13.06 | Model routing & fallbacks | planned | 45 min |
-| 13.07 | Versioning prompts and tools | planned | 40 min |
-| 13.08 | Deploying with Docker | planned | 45 min |
-| 13.09 | Rate limits & backpressure | planned | 40 min |
-| 13.10 | Incident playbooks | planned | 35 min |
+| 13.01 | [From notebook to service](01-from-notebook-to-service/docs/en.md) | Build | 45 min |
+| 13.02 | [Durable execution](02-durable-execution/docs/en.md) | Build | 55 min |
+| 13.03 | [Queues, workers & long jobs](03-queues-workers-long-jobs/docs/en.md) | Build | 50 min |
+| 13.04 | [Prompt caching & latency](04-prompt-caching-latency/docs/en.md) | Build | 45 min |
+| 13.05 | [Cost control at scale](05-cost-control-at-scale/docs/en.md) | Build | 40 min |
+| 13.06 | [Model routing & fallbacks](06-model-routing-fallbacks/docs/en.md) | Build | 45 min |
+| 13.07 | [Versioning prompts and tools](07-versioning-prompts-and-tools/docs/en.md) | Build | 40 min |
+| 13.08 | [Deploying with Docker](08-deploying-with-docker/docs/en.md) | Build | 45 min |
+| 13.09 | [Rate limits & backpressure](09-rate-limits-backpressure/docs/en.md) | Build | 40 min |
+| 13.10 | [Incident playbooks](10-incident-playbooks/docs/en.md) | Build | 35 min |
 
 Every live lesson folder has `docs/en.md`, runnable `code/` with tests, a `quiz.json`, and an artifact in `outputs/`.
 Want to write a planned lesson? See [CONTRIBUTING.md](../../CONTRIBUTING.md) and [LESSON_TEMPLATE.md](../../LESSON_TEMPLATE.md).

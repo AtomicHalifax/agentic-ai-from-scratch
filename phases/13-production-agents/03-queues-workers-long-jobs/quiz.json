@@ -1,0 +1,78 @@
+{
+  "lesson": "03-queues-workers-long-jobs",
+  "title": "Queues, Workers & Long Jobs",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "A worker crashes holding a job. Without leases, what happens to the job?",
+      "options": [
+        "Another worker takes it",
+        "It stays 'running' forever",
+        "It's retried immediately",
+        "It's deleted"
+      ],
+      "correct": 1,
+      "explanation": "A lease that expires is what returns a dead worker's job to the queue."
+    },
+    {
+      "stage": "check",
+      "question": "What does the fencing token protect against?",
+      "options": [
+        "Two workers leasing the same job at once",
+        "A stalled worker writing its stale result after another worker took the job over",
+        "Slow heartbeats",
+        "Priority inversion"
+      ],
+      "correct": 1,
+      "explanation": "Completion requires the current lease token, so the late worker is refused."
+    },
+    {
+      "stage": "check",
+      "question": "Which error should go straight to the dead-letter queue?",
+      "options": [
+        "A model API timeout",
+        "A 429 rate limit",
+        "A ValueError from invalid ticket text",
+        "A connection reset"
+      ],
+      "correct": 2,
+      "explanation": "Permanent errors don't get better with retries; retrying only repeats work and side effects."
+    },
+    {
+      "stage": "check",
+      "question": "Why add jitter to backoff?",
+      "options": [
+        "To make retries slower",
+        "So many failed jobs don't all retry at the same moment",
+        "It's required by SQLite",
+        "To change priorities"
+      ],
+      "correct": 1,
+      "explanation": "Synchronised retries become a thundering herd."
+    },
+    {
+      "stage": "check",
+      "question": "Leases give at-least-once processing. What else is needed so side effects don't repeat?",
+      "options": [
+        "More workers",
+        "Idempotent or journaled steps inside the job (Lesson 2)",
+        "Longer leases",
+        "A bigger queue"
+      ],
+      "correct": 1,
+      "explanation": "A job that seemed dead may run twice; its effects must be safe to repeat."
+    },
+    {
+      "stage": "post",
+      "question": "Jobs keep dying at the same step after 3 attempts each. Best next move?",
+      "options": [
+        "Raise max_attempts to 10",
+        "Read the dead-letter errors: a repeatable failure is a bug or bad input, not bad luck",
+        "Add workers",
+        "Shorten the lease"
+      ],
+      "correct": 1,
+      "explanation": "Investigate the dead-letter queue before turning up retries."
+    }
+  ]
+}

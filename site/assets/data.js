@@ -39,7 +39,7 @@ window.SITE = {
   "totals": {
     "phases": 16,
     "lessons": 163,
-    "published": 145,
+    "published": 163,
     "hours": 127
   }
 };
@@ -1535,88 +1535,108 @@ window.PHASES = [
   "id": "13-production-agents",
   "name": "Production Agents",
   "desc": "Durable execution, queues, caching, routing, cost control, versioning, and incident playbooks.",
-  "status": "planned",
-  "published": 0,
+  "status": "complete",
+  "published": 10,
   "lessons": [
    {
     "id": "01-from-notebook-to-service",
     "title": "From notebook to service",
     "minutes": 45,
     "path": "phases/13-production-agents/01-from-notebook-to-service",
-    "type": "",
-    "num": "13.01"
+    "type": "Build",
+    "num": "13.01",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "02-durable-execution",
     "title": "Durable execution",
     "minutes": 55,
     "path": "phases/13-production-agents/02-durable-execution",
-    "type": "",
-    "num": "13.02"
+    "type": "Build",
+    "num": "13.02",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "03-queues-workers-long-jobs",
     "title": "Queues, workers & long jobs",
     "minutes": 50,
     "path": "phases/13-production-agents/03-queues-workers-long-jobs",
-    "type": "",
-    "num": "13.03"
+    "type": "Build",
+    "num": "13.03",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "04-prompt-caching-latency",
     "title": "Prompt caching & latency",
     "minutes": 45,
     "path": "phases/13-production-agents/04-prompt-caching-latency",
-    "type": "",
-    "num": "13.04"
+    "type": "Build",
+    "num": "13.04",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "05-cost-control-at-scale",
     "title": "Cost control at scale",
     "minutes": 40,
     "path": "phases/13-production-agents/05-cost-control-at-scale",
-    "type": "",
-    "num": "13.05"
+    "type": "Build",
+    "num": "13.05",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "06-model-routing-fallbacks",
     "title": "Model routing & fallbacks",
     "minutes": 45,
     "path": "phases/13-production-agents/06-model-routing-fallbacks",
-    "type": "",
-    "num": "13.06"
+    "type": "Build",
+    "num": "13.06",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "07-versioning-prompts-and-tools",
     "title": "Versioning prompts and tools",
     "minutes": 40,
     "path": "phases/13-production-agents/07-versioning-prompts-and-tools",
-    "type": "",
-    "num": "13.07"
+    "type": "Build",
+    "num": "13.07",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "08-deploying-with-docker",
     "title": "Deploying with Docker",
     "minutes": 45,
     "path": "phases/13-production-agents/08-deploying-with-docker",
-    "type": "",
-    "num": "13.08"
+    "type": "Build",
+    "num": "13.08",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "09-rate-limits-backpressure",
     "title": "Rate limits & backpressure",
     "minutes": 40,
     "path": "phases/13-production-agents/09-rate-limits-backpressure",
-    "type": "",
-    "num": "13.09"
+    "type": "Build",
+    "num": "13.09",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "10-incident-playbooks",
     "title": "Incident playbooks",
     "minutes": 35,
     "path": "phases/13-production-agents/10-incident-playbooks",
-    "type": "",
-    "num": "13.10"
+    "type": "Build",
+    "num": "13.10",
+    "published": true,
+    "hasQuiz": true
    }
   ]
  },
@@ -1624,72 +1644,88 @@ window.PHASES = [
   "id": "14-agent-ux",
   "name": "Agent UX & Interfaces",
   "desc": "Streaming step views, approvals and undo, voice, background agents, and the design of trust.",
-  "status": "planned",
-  "published": 0,
+  "status": "complete",
+  "published": 8,
   "lessons": [
    {
     "id": "01-streaming-uis-for-agents",
     "title": "Streaming UIs for agents",
     "minutes": 45,
     "path": "phases/14-agent-ux/01-streaming-uis-for-agents",
-    "type": "",
-    "num": "14.01"
+    "type": "Build",
+    "num": "14.01",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "02-showing-the-work-step-views",
     "title": "Showing the work: step views",
     "minutes": 40,
     "path": "phases/14-agent-ux/02-showing-the-work-step-views",
-    "type": "",
-    "num": "14.02"
+    "type": "Build",
+    "num": "14.02",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "03-approvals-undo",
     "title": "Approvals & undo",
     "minutes": 40,
     "path": "phases/14-agent-ux/03-approvals-undo",
-    "type": "",
-    "num": "14.03"
+    "type": "Build",
+    "num": "14.03",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "04-chat-is-not-the-only-interface",
     "title": "Chat is not the only interface",
     "minutes": 35,
     "path": "phases/14-agent-ux/04-chat-is-not-the-only-interface",
-    "type": "",
-    "num": "14.04"
+    "type": "Build",
+    "num": "14.04",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "05-voice-agents",
     "title": "Voice agents",
     "minutes": 55,
     "path": "phases/14-agent-ux/05-voice-agents",
-    "type": "",
-    "num": "14.05"
+    "type": "Build",
+    "num": "14.05",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "06-background-agents-notifications",
     "title": "Background agents & notifications",
     "minutes": 40,
     "path": "phases/14-agent-ux/06-background-agents-notifications",
-    "type": "",
-    "num": "14.06"
+    "type": "Build",
+    "num": "14.06",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "07-generative-ui",
     "title": "Generative UI",
     "minutes": 45,
     "path": "phases/14-agent-ux/07-generative-ui",
-    "type": "",
-    "num": "14.07"
+    "type": "Build",
+    "num": "14.07",
+    "published": true,
+    "hasQuiz": true
    },
    {
     "id": "08-trust-and-explainability",
     "title": "Trust and explainability",
     "minutes": 35,
     "path": "phases/14-agent-ux/08-trust-and-explainability",
-    "type": "",
-    "num": "14.08"
+    "type": "Build",
+    "num": "14.08",
+    "published": true,
+    "hasQuiz": true
    }
   ]
  },

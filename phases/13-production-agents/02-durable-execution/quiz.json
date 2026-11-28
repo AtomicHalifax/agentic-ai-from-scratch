@@ -1,0 +1,78 @@
+{
+  "lesson": "02-durable-execution",
+  "title": "Durable Execution",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "An agent refunds an order, then its process is killed. The orchestrator restarts the run from the beginning. What's the risk?",
+      "options": [
+        "None",
+        "The refund happens twice",
+        "The email isn't sent",
+        "The model gets slower"
+      ],
+      "correct": 1,
+      "explanation": "Restarting from scratch re-runs side effects unless each step is journaled or idempotent."
+    },
+    {
+      "stage": "check",
+      "question": "Why does the journal record the model's decisions, not just tool results?",
+      "options": [
+        "To save tokens only",
+        "On replay a fresh model call could choose differently, and the code would diverge from the journal",
+        "Models are deterministic",
+        "For logging"
+      ],
+      "correct": 1,
+      "explanation": "Replaying recorded decisions keeps the path identical, and avoids paying for the same calls again."
+    },
+    {
+      "stage": "check",
+      "question": "The process dies after the payment API charged but before the journal write. What prevents a double charge?",
+      "options": [
+        "The journal",
+        "An idempotency key derived from run id and step number, which the payment API dedupes on",
+        "A retry limit",
+        "Nothing can"
+      ],
+      "correct": 1,
+      "explanation": "The key covers the gap the journal can't: the API sees the same key and returns the first result."
+    },
+    {
+      "stage": "check",
+      "question": "The email API ignores idempotency keys. What delivery guarantee does the email step have?",
+      "options": [
+        "Exactly-once",
+        "At-least-once: a crash in the gap can send it twice",
+        "At-most-once",
+        "None at all"
+      ],
+      "correct": 1,
+      "explanation": "Without dedupe at the receiver or an outbox, the gap means a possible repeat."
+    },
+    {
+      "stage": "check",
+      "question": "On replay, step 4 is 'refund 400' but the journal says 'refund 40'. What should happen?",
+      "options": [
+        "Use 400",
+        "Raise NonDeterminism: the code and the journal disagree, so continuing would mix two programs",
+        "Use 40",
+        "Skip the step"
+      ],
+      "correct": 1,
+      "explanation": "Determinism checks stop silent corruption when code changes under in-flight runs."
+    },
+    {
+      "stage": "post",
+      "question": "You must ship a code change while 200 durable runs are in flight. Safest approach?",
+      "options": [
+        "Deploy and hope",
+        "Keep the old version running for in-flight runs (or migrate them deliberately); new runs use the new version",
+        "Delete the journals",
+        "Restart all runs"
+      ],
+      "correct": 1,
+      "explanation": "Pin runs to the code that started them, or migrate on purpose."
+    }
+  ]
+}

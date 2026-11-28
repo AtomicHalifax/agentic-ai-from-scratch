@@ -1,0 +1,78 @@
+{
+  "lesson": "10-incident-playbooks",
+  "title": "Incident Playbooks",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "An agent is emailing customer data to an attacker, and every send succeeds. Which signal catches it?",
+      "options": [
+        "Error rate",
+        "Latency",
+        "External sends per window, compared with a baseline",
+        "CPU usage"
+      ],
+      "correct": 2,
+      "explanation": "Agent incidents often look healthy to generic metrics."
+    },
+    {
+      "stage": "check",
+      "question": "Which automatic action is safe to take without a human?",
+      "options": [
+        "Refund affected customers",
+        "Delete suspicious data",
+        "Block email to external domains",
+        "Email all customers"
+      ],
+      "correct": 2,
+      "explanation": "Automatic actions should be reversible and low-risk."
+    },
+    {
+      "stage": "check",
+      "question": "Why did the first version enable the search cache during the bad release?",
+      "options": [
+        "The cache was broken",
+        "A generic run-latency detector fired for a looping release, and its playbook assumed a slow tool",
+        "The release was slow",
+        "Random chance"
+      ],
+      "correct": 1,
+      "explanation": "Shared symptoms need span-level signals before automatic fixes."
+    },
+    {
+      "stage": "check",
+      "question": "Why did the exfiltration detector stay open after sends were blocked?",
+      "options": [
+        "A bug",
+        "It counts attempts; blocking the channel doesn't mean the attack stopped",
+        "The block failed",
+        "The baseline was wrong"
+      ],
+      "correct": 1,
+      "explanation": "Humans need to know the attack is still going on."
+    },
+    {
+      "stage": "check",
+      "question": "What does the test that checks 'each injection fires only its own detector' protect?",
+      "options": [
+        "Speed",
+        "That each playbook's automatic action responds to the cause it was written for",
+        "Coverage",
+        "Logging"
+      ],
+      "correct": 1,
+      "explanation": "Misattributed alerts trigger wrong fixes."
+    },
+    {
+      "stage": "post",
+      "question": "After the incident, what turns it into lasting protection?",
+      "options": [
+        "Closing the ticket",
+        "A postmortem with root cause, plus the failing trajectories added to the eval suite",
+        "Raising thresholds",
+        "Muting the alert"
+      ],
+      "correct": 1,
+      "explanation": "Learn from it: fix the cause, and test for it."
+    }
+  ]
+}

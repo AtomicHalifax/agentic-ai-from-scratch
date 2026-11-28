@@ -1,0 +1,78 @@
+{
+  "lesson": "05-cost-control-at-scale",
+  "title": "Cost Control at Scale",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "One run loops for 40 steps. Which limit caps its cost?",
+      "options": [
+        "Tenant monthly budget",
+        "Per-run token budget",
+        "User daily quota",
+        "Rate limits"
+      ],
+      "correct": 1,
+      "explanation": "Each level catches a different failure; the run budget catches a looping run."
+    },
+    {
+      "stage": "check",
+      "question": "Why did a spend-rate kill switch fail to catch the bad release?",
+      "options": [
+        "It was disabled",
+        "Per-run budgets capped each loop and traffic was lighter, so spend rate looked normal; the abnormal thing was runs hitting limits",
+        "Spend can't be measured",
+        "The release was fine"
+      ],
+      "correct": 1,
+      "explanation": "Watch behaviour (stopped-run share) as well as spend."
+    },
+    {
+      "stage": "check",
+      "question": "A user ended at 1.62 against a 1.5 daily quota. Why?",
+      "options": [
+        "A bug",
+        "Quotas are checked before a run starts, so the last admitted run can overshoot",
+        "Rounding",
+        "Two users shared a key"
+      ],
+      "correct": 1,
+      "explanation": "Admission control can be overshot by one run; size quotas knowing that."
+    },
+    {
+      "stage": "check",
+      "question": "Which metric shows whether a cheaper model actually saved money?",
+      "options": [
+        "Total spend",
+        "Cost per run",
+        "Cost per successful task",
+        "Tokens per request"
+      ],
+      "correct": 2,
+      "explanation": "Cheaper runs that fail more can cost more per useful result."
+    },
+    {
+      "stage": "check",
+      "question": "What should a tenant see when their monthly budget is exhausted?",
+      "options": [
+        "A generic error",
+        "A clear refusal with the reason and what to do (upgrade, wait, contact)",
+        "Nothing: runs silently fail",
+        "A timeout"
+      ],
+      "correct": 1,
+      "explanation": "Refusals need reasons users can act on."
+    },
+    {
+      "stage": "post",
+      "question": "Where should the kill switch take traffic when it disables v2?",
+      "options": [
+        "Nowhere: stop the service",
+        "The previous known-good version",
+        "A random model",
+        "The largest model"
+      ],
+      "correct": 1,
+      "explanation": "Fallback to the last good release keeps the product working."
+    }
+  ]
+}

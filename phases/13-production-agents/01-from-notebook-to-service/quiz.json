@@ -1,0 +1,78 @@
+{
+  "lesson": "01-from-notebook-to-service",
+  "title": "From Notebook to Service",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "An agent run takes 40 s; the load balancer times out at 30 s. What's the right fix?",
+      "options": [
+        "Raise the proxy timeout to 60 s",
+        "Make runs asynchronous: POST returns 202 + a run id, and the client polls or streams",
+        "Use a faster model",
+        "Retry on the client"
+      ],
+      "correct": 1,
+      "explanation": "Long work shouldn't hold a request open. Return 202 and a run id; status comes from GET or a stream."
+    },
+    {
+      "stage": "check",
+      "question": "Why does the service answer 503 with Retry-After when the queue is full, instead of queueing the run?",
+      "options": [
+        "503 is faster to send",
+        "Accepting work it can't start soon only moves the failure later; a fast no is something the client can act on",
+        "HTTP requires it",
+        "To save memory"
+      ],
+      "correct": 1,
+      "explanation": "Load shedding at admission keeps latency bounded and tells clients when to try again."
+    },
+    {
+      "stage": "check",
+      "question": "A client retries a POST after a network error. What prevents a second run?",
+      "options": [
+        "A rate limit",
+        "The Idempotency-Key header: the same key returns the original run",
+        "A database lock",
+        "The deadline"
+      ],
+      "correct": 1,
+      "explanation": "Idempotency keys turn retried requests into lookups."
+    },
+    {
+      "stage": "check",
+      "question": "The demo's runs ended after 1.51 s with a 1.0 s deadline. Why?",
+      "options": [
+        "A bug in time.monotonic",
+        "The deadline is checked between steps and can't interrupt a tool call already blocking",
+        "The model was slow",
+        "Python threads are slow"
+      ],
+      "correct": 1,
+      "explanation": "Deadlines bound steps; tools and model calls need their own timeouts."
+    },
+    {
+      "stage": "check",
+      "question": "During shutdown, what should /readyz return?",
+      "options": [
+        "200, the process is still alive",
+        "503, so the load balancer stops sending traffic while in-flight runs finish",
+        "404",
+        "It should be removed"
+      ],
+      "correct": 1,
+      "explanation": "Alive but not ready: drain without receiving new work."
+    },
+    {
+      "stage": "post",
+      "question": "Your run state lives in a Python dict in the web process. What breaks first?",
+      "options": [
+        "Validation",
+        "A restart or deploy loses every run's status and result",
+        "Logging",
+        "JSON parsing"
+      ],
+      "correct": 1,
+      "explanation": "In-memory state disappears with the process; Lesson 2 moves it to durable storage."
+    }
+  ]
+}

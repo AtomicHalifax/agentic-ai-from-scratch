@@ -1,0 +1,78 @@
+{
+  "lesson": "04-prompt-caching-latency",
+  "title": "Prompt Caching & Latency",
+  "questions": [
+    {
+      "stage": "pre",
+      "question": "Prefix caching reuses work for which part of a prompt?",
+      "options": [
+        "The end",
+        "The longest previously-seen beginning",
+        "Random blocks",
+        "Only the system prompt, always"
+      ],
+      "correct": 1,
+      "explanation": "Caches match prefixes, so anything that changes early breaks reuse for everything after."
+    },
+    {
+      "stage": "check",
+      "question": "Why did 'timestamp first' get 0% cache hits?",
+      "options": [
+        "Timestamps are long",
+        "A value that changes on every call at the very top makes every prefix new",
+        "The provider blocks timestamps",
+        "It used more tokens"
+      ],
+      "correct": 1,
+      "explanation": "The first differing character ends the cached prefix."
+    },
+    {
+      "stage": "check",
+      "question": "Tools are serialised from a set, so their order varies. Effect?",
+      "options": [
+        "None",
+        "Cache hits drop whenever the order changes, though the content is identical",
+        "Tools stop working",
+        "The model refuses"
+      ],
+      "correct": 1,
+      "explanation": "Stable serialisation (sorted, fixed formatting) keeps prefixes identical."
+    },
+    {
+      "stage": "check",
+      "question": "Three independent tools take 0.30, 0.45 and 0.25 s. Run in parallel, the wait is about…",
+      "options": [
+        "1.0 s",
+        "0.45 s",
+        "0.25 s",
+        "0.15 s"
+      ],
+      "correct": 1,
+      "explanation": "Parallel waits for the slowest one instead of the sum."
+    },
+    {
+      "stage": "check",
+      "question": "Which tool results are safe to cache with a TTL?",
+      "options": [
+        "refund",
+        "send_email",
+        "Read-only lookups like search_kb",
+        "All of them"
+      ],
+      "correct": 2,
+      "explanation": "Caching a side-effecting tool would skip doing the action."
+    },
+    {
+      "stage": "post",
+      "question": "Your cached-token hit rate dropped from 80% to 10% after a release. First place to look?",
+      "options": [
+        "The model version",
+        "A diff of two consecutive prompts, to find the first character that differs",
+        "The rate limits",
+        "Token pricing"
+      ],
+      "correct": 1,
+      "explanation": "Something early in the prompt became dynamic or unstable."
+    }
+  ]
+}
