@@ -52,6 +52,36 @@
       '<div class="book-meta"><p>' + b.blurb + ' ' + count + ' chapters.</p><span class="book-status">In the works · ships with v1.0</span></div></article>';
   }).join('');
 
+  /* ---------- recommended reading ---------- */
+  var READING = [
+    { title: 'AI Engineering', sub: 'Building Applications with Foundation Models', author: 'Chip Huyen',
+      pub: "O'Reilly · 2025", cover: '/assets/books/ai-engineering.jpg',
+      url: 'https://www.oreilly.com/library/view/ai-engineering/9781098166298/',
+      about: 'The wider engineering around foundation models: evaluation, prompt engineering, RAG, agents, fine-tuning, dataset engineering, and inference optimisation.',
+      pairs: 'Phases 01, 05, 11 and 13' },
+    { title: 'AI Agents in Action', sub: 'Second Edition · Intelligent workflows with LLMs, MCP, A2A, and more', author: 'Micheal Lanham',
+      pub: 'Manning · 2026', cover: '/assets/books/ai-agents-in-action.jpg',
+      url: 'https://www.manning.com/books/ai-agents-in-action-second-edition',
+      about: 'A hands-on, framework-level tour of building agents: tools, memory, planning, multi-agent workflows, MCP and A2A, voice agents, and containerised deployment.',
+      pairs: 'Phases 07, 08 and 09' },
+    { title: 'Designing Autonomous AI', sub: 'A Guide for Machine Teaching', author: 'Kence Anderson',
+      pub: "O'Reilly · 2022", cover: '/assets/books/designing-autonomous-ai.jpg',
+      url: 'https://www.oreilly.com/library/view/designing-autonomous-ai/9781098110741/',
+      about: 'How to design autonomous decision-making systems by breaking tasks into skills and combining learning, optimisation, control and expert rules. A systems view from industrial autonomy.',
+      pairs: 'Phases 06 and 08' },
+  ];
+  var readingGrid = document.getElementById('readingGrid');
+  if (readingGrid) readingGrid.innerHTML = READING.map(function (b, i) {
+    return '<article class="read-card reveal" style="--d:' + i * 50 + 'ms">' +
+      '<a class="read-cover" href="' + b.url + '" target="_blank" rel="noopener" aria-label="' + b.title + ' by ' + b.author + '">' +
+      '<img src="' + b.cover + '" alt="Cover of ' + b.title + ' by ' + b.author + '" loading="lazy" width="360" height="460"></a>' +
+      '<div class="read-meta"><span class="read-pub">' + b.pub + '</span>' +
+      '<h3 class="read-title">' + b.title + '</h3><p class="read-sub">' + b.sub + '</p>' +
+      '<p class="read-author">' + b.author + '</p><p class="read-about">' + b.about + '</p>' +
+      '<p class="read-pairs">Pairs with: ' + b.pairs + '</p>' +
+      '<a class="read-link" href="' + b.url + '" target="_blank" rel="noopener">View the book →</a></div></article>';
+  }).join('');
+
   /* ---------- phase drawer ---------- */
   var overlay = document.getElementById('phaseOverlay');
   var lessonsEl = document.getElementById('modalLessons');
