@@ -202,6 +202,12 @@
   <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/mcp-frameworks/third-party-server/</loc><priority>0.6</priority></url>
   <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/mcp-frameworks/framework-or-not/</loc><priority>0.6</priority></url>
   <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/mcp-frameworks/porting-frameworks/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/coding-agents/says-fixed-tests-fail/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/coding-agents/edits-keep-breaking-files/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/coding-agents/agent-edits-the-tests/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/coding-agents/where-to-start-in-a-big-repo/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/coding-agents/clicks-that-change-nothing/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/coding-agents/two-hundred-module-migration/</loc><priority>0.6</priority></url>
   <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/evals-observability/why-agent-evals-are-hard/</loc><priority>0.6</priority></url>
   <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/evals-observability/green-evals-unhappy-users/</loc><priority>0.6</priority></url>
   <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/evals-observability/grade-the-path/</loc><priority>0.6</priority></url>
@@ -215,4 +221,14 @@
   <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/safety-security/run-model-written-code/</loc><priority>0.6</priority></url>
   <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/safety-security/approvals-everyone-clicks/</loc><priority>0.6</priority></url>
   <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/safety-security/investigate-wrong-payment/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/production/crash-between-refund-and-email/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/production/cache-hit-rate-dropped/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/production/provider-outage/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/production/three-hundred-tickets-429/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/production/which-release-made-this-run/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/production/agent-incident-at-night/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/agent-ux/spinner-for-thirty-seconds/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/agent-ux/one-undo-button/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/agent-ux/everyone-muted-the-agent/</loc><priority>0.6</priority></url>
+  <url><loc>https://agentic-ai-from-scratch.vercel.app/interviews/agent-ux/confident-cited-and-wrong/</loc><priority>0.6</priority></url>
 </urlset>

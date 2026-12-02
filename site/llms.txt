@@ -253,7 +253,7 @@ Everything at once. A loop, tool registry, memory, MCP, subagents, permissions, 
 
 ## Interview questions
 
-50 practice questions with short and full answers, follow-ups and common wrong answers: https://agentic-ai-from-scratch.vercel.app/interviews/
+66 practice questions with short and full answers, follow-ups and common wrong answers: https://agentic-ai-from-scratch.vercel.app/interviews/
 
 - The agent takes a different path every run, even at temperature 0 (level 1 Fundamentals, Concept): https://agentic-ai-from-scratch.vercel.app/interviews/llm-foundations/different-answer-every-run/
 - Thirty turns in, the agent forgets what it was asked to do (level 2 Practitioner, Debug): https://agentic-ai-from-scratch.vercel.app/interviews/llm-foundations/forgets-the-task/
@@ -292,6 +292,12 @@ Everything at once. A loop, tool registry, memory, MCP, subagents, permissions, 
 - Someone wants to connect a third-party MCP server (level 3 Senior, Design): https://agentic-ai-from-scratch.vercel.app/interviews/mcp-frameworks/third-party-server/
 - Framework or no framework? (level 3 Senior, Trade-off): https://agentic-ai-from-scratch.vercel.app/interviews/mcp-frameworks/framework-or-not/
 - Port an agent from one framework to another (level 3 Senior, Design): https://agentic-ai-from-scratch.vercel.app/interviews/mcp-frameworks/porting-frameworks/
+- The agent says "Fixed!" and the tests still fail (level 1 Fundamentals, Concept): https://agentic-ai-from-scratch.vercel.app/interviews/coding-agents/says-fixed-tests-fail/
+- Edits that fail, or succeed and break the file (level 2 Practitioner, Design): https://agentic-ai-from-scratch.vercel.app/interviews/coding-agents/edits-keep-breaking-files/
+- The agent made the tests pass by changing the tests (level 2 Practitioner, Debug): https://agentic-ai-from-scratch.vercel.app/interviews/coding-agents/agent-edits-the-tests/
+- Where to start in a repo the agent has never seen (level 3 Senior, Trade-off): https://agentic-ai-from-scratch.vercel.app/interviews/coding-agents/where-to-start-in-a-big-repo/
+- Every click looks right and nothing changes (level 2 Practitioner, Debug): https://agentic-ai-from-scratch.vercel.app/interviews/coding-agents/clicks-that-change-nothing/
+- A 200-module migration that outlives the context window (level 3 Senior, Design): https://agentic-ai-from-scratch.vercel.app/interviews/coding-agents/two-hundred-module-migration/
 - Why are agent evals harder than model evals? (level 1 Fundamentals, Concept): https://agentic-ai-from-scratch.vercel.app/interviews/evals-observability/why-agent-evals-are-hard/
 - The golden set is all green, and users are unhappy (level 3 Senior, Debug): https://agentic-ai-from-scratch.vercel.app/interviews/evals-observability/green-evals-unhappy-users/
 - Grade the path, not just the answer (level 2 Practitioner, Concept): https://agentic-ai-from-scratch.vercel.app/interviews/evals-observability/grade-the-path/
@@ -305,3 +311,13 @@ Everything at once. A loop, tool registry, memory, MCP, subagents, permissions, 
 - Run model-written code safely (level 3 Senior, Design): https://agentic-ai-from-scratch.vercel.app/interviews/safety-security/run-model-written-code/
 - Approval prompts that everyone clicks through (level 3 Senior, Trade-off): https://agentic-ai-from-scratch.vercel.app/interviews/safety-security/approvals-everyone-clicks/
 - The agent paid the wrong supplier. Investigate. (level 4 Staff, Design): https://agentic-ai-from-scratch.vercel.app/interviews/safety-security/investigate-wrong-payment/
+- The worker died between the refund and the email (level 3 Senior, Design): https://agentic-ai-from-scratch.vercel.app/interviews/production/crash-between-refund-and-email/
+- The prompt cache hit rate fell to zero (level 2 Practitioner, Debug): https://agentic-ai-from-scratch.vercel.app/interviews/production/cache-hit-rate-dropped/
+- The model provider is down for three minutes (level 2 Practitioner, Design): https://agentic-ai-from-scratch.vercel.app/interviews/production/provider-outage/
+- 300 tickets and a wall of 429s (level 2 Practitioner, Estimate): https://agentic-ai-from-scratch.vercel.app/interviews/production/three-hundred-tickets-429/
+- Which prompt and tool version produced this run? (level 3 Senior, Design): https://agentic-ai-from-scratch.vercel.app/interviews/production/which-release-made-this-run/
+- Paged at night for an agent incident (level 4 Staff, Design): https://agentic-ai-from-scratch.vercel.app/interviews/production/agent-incident-at-night/
+- Thirty seconds of spinner, then a wall of text (level 1 Fundamentals, Concept): https://agentic-ai-from-scratch.vercel.app/interviews/agent-ux/spinner-for-thirty-seconds/
+- One "Undo" button for everything the agent did (level 3 Senior, Design): https://agentic-ai-from-scratch.vercel.app/interviews/agent-ux/one-undo-button/
+- Everyone muted the background agent (level 2 Practitioner, Design): https://agentic-ai-from-scratch.vercel.app/interviews/agent-ux/everyone-muted-the-agent/
+- Confident, cited, and wrong (level 3 Senior, Trade-off): https://agentic-ai-from-scratch.vercel.app/interviews/agent-ux/confident-cited-and-wrong/

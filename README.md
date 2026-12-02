@@ -140,7 +140,7 @@ Prerequisites: comfortable Python, and a terminal. No ML background needed.
 
 ## Interview prep
 
-[**50 agent engineering interview questions**](https://agentic-ai-from-scratch.vercel.app/interviews/) across 8 topics, from fundamentals to staff level: concept, debugging, design, trade-off, estimation and whiteboard-code questions. Each one has a short answer, a full answer, follow-ups with what a strong reply covers, the wrong answers interviewers hear most, and links to the lessons that teach it. The source lives in [`interviews/`](interviews/), one Markdown file per question.
+[**66 agent engineering interview questions**](https://agentic-ai-from-scratch.vercel.app/interviews/) across 11 topics, from fundamentals to staff level: concept, debugging, design, trade-off, estimation and whiteboard-code questions. Each one has a short answer, a full answer, follow-ups with what a strong reply covers, the wrong answers interviewers hear most, and links to the lessons that teach it. The source lives in [`interviews/`](interviews/), one Markdown file per question.
 
 ## Contents
 
