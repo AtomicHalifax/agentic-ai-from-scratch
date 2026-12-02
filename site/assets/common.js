@@ -106,7 +106,7 @@
     ['How lessons work', '/#how'],
     ['Skills', REPO_URL + '/tree/main/skills', 1],
     ['Contents', '/#contents'],
-    ['Learning paths', '/#paths'],
+    ['Learning paths', '/paths/'],
     ['Interviews', '/interviews/'],
     ['Roadmap', REPO_URL + '/blob/main/ROADMAP.md', 1],
     ['Machines', '/#machines'],

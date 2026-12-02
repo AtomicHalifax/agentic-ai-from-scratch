@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning paths | Agentic AI from Scratch</title>
+  <meta name="description" content="Four learning paths through the free Agentic AI from Scratch course: single agents, tools and computer use, multi-agent systems, and reliable agents in production. Each path with its phases, lessons, projects and time.">
+  <link rel="canonical" href="https://agentic-ai-from-scratch.vercel.app/paths/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Agentic AI from Scratch">
+  <meta property="og:title" content="Learning paths | Agentic AI from Scratch">
+  <meta property="og:description" content="Four learning paths through 16 phases: what each one builds, in what order, and how long it takes.">
+  <meta property="og:url" content="https://agentic-ai-from-scratch.vercel.app/paths/">
+  <meta property="og:image" content="https://agentic-ai-from-scratch.vercel.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fafaf5">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <script>
+    (function () {
+      var t = null;
+      try { t = sessionStorage.getItem('aafs-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = 'light';   /* every new visit opens in day mode */
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/GeistPixel-Square.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css?v=5">
+  <link rel="stylesheet" href="/assets/paths.css?v=1">
+  <!-- Vercel Web Analytics -->
+  <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+  <script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="paths-page">
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="logo" aria-label="Agentic AI from Scratch home"><svg class="logo-icon" viewBox="0 0 16 16" width="20" height="20" shape-rendering="crispEdges" aria-hidden="true"><path class="logo-loop" d="M2 3h7v2H4v8h8V9h2v6H2zM9 1h1v6H9zM10 2h1v4h-1zM11 3h1v2h-1z"/><path class="logo-core" d="M6 7h4v4H6z"/></svg>AGENTS / FROM SCRATCH</a>
+      <nav class="header-nav" id="headerNav" aria-label="Primary">
+        <a href="/#contents">Contents</a>
+        <a href="/paths/" aria-current="page">Paths</a>
+        <a href="/interviews/">Interviews</a>
+        <a href="/#machines">Machines</a>
+        <a href="/#maintainer">About</a>
+        <a href="#" data-repo-link target="_blank" rel="noopener" class="header-github" aria-label="GitHub repository"><span data-icon="github" data-icon-size="15"></span><span class="star-count" data-stars hidden></span></a>
+      </nav>
+      <button class="icon-btn" type="button" id="searchToggle" aria-label="Search lessons (⌘K)" title="Search (⌘K)">
+        <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+      <button class="icon-btn" type="button" id="themeToggle" aria-label="Toggle theme"><span id="themeIcon">N</span></button>
+      <button class="icon-btn menu-toggle" type="button" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteMenu">≡</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO + ROUTE MAP ================= -->
+    <section class="container pt-hero">
+      <nav class="lesson-crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Learning paths</nav>
+      <h1 class="lesson-title">Learning paths</h1>
+      <div class="pt-hero-grid">
+        <p class="pt-lede">The course is one route with a fork in it. Everyone starts with setup and the single-agent path, because every later phase builds on the loop, tools and memory from it. Then pick the branch that matches what you're building: tools and computers, teams of agents, or production. Every branch meets at the capstone, where you build your own agent harness.</p>
+        <dl class="pt-stats">
+          <div><dt>Paths</dt><dd>4</dd></div>
+          <div><dt>Phases</dt><dd data-phase-num>16</dd></div>
+          <div><dt>Lessons</dt><dd data-lesson-num>163</dd></div>
+          <div><dt>Hours</dt><dd>~<span data-hours-num>127</span></dd></div>
+        </dl>
+      </div>
+
+      <figure class="pt-map" id="routeMap" aria-labelledby="routeMapCap">
+        <div class="pt-map-scroll">
+          <svg class="pt-map-svg" viewBox="0 0 1000 340" role="img" aria-label="Route map: Phase 00 setup, then Path 01 through phases 01 to 06, then three branches: Path 02 (phases 07 and 10), Path 03 (phases 08 and 09) and Path 04 (phases 11 to 14), all ending at the Phase 15 capstone." data-route-map></svg>
+        </div>
+        <figcaption class="pt-map-foot">
+          <p class="pt-map-cap" id="routeMapCap" data-map-caption>Start at Phase 00, follow Path 01, then take any branch to the capstone.</p>
+          <div class="pt-map-tools">
+            <div class="pt-legend" role="group" aria-label="Highlight a path">
+              <button type="button" class="pt-chip" data-focus-path="p1"><i class="pt-swatch p1"></i>Path 01</button>
+              <button type="button" class="pt-chip" data-focus-path="p2"><i class="pt-swatch p2"></i>Path 02</button>
+              <button type="button" class="pt-chip" data-focus-path="p3"><i class="pt-swatch p3"></i>Path 03</button>
+              <button type="button" class="pt-chip" data-focus-path="p4"><i class="pt-swatch p4"></i>Path 04</button>
+            </div>
+            <button type="button" class="btn btn--quiet pt-play" id="motionToggle" aria-pressed="false">❚❚ Pause animation</button>
+          </div>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- ================= CHOOSER ================= -->
+    <section class="section container" aria-labelledby="chooseTitle">
+      <header class="section-head">
+        <div>
+          <p class="eyebrow">Where to start</p>
+          <h2 class="section-title" id="chooseTitle">Pick by what you want to build</h2>
+        </div>
+        <div class="pt-pace">
+          <p class="section-lede">The order that works for most people: Phase 00, Path 01, any branch, then the capstone. Time estimates below use your pace.</p>
+          <label class="pt-pace-label">My pace
+            <select id="paceSelect">
+              <option value="3">3 hours a week</option>
+              <option value="5" selected>5 hours a week</option>
+              <option value="10">10 hours a week</option>
+              <option value="20">20 hours a week</option>
+            </select>
+          </label>
+        </div>
+      </header>
+      <div class="pt-choose">
+        <a class="pt-goal" href="#path-01" data-path="p1">
+          <span class="pt-goal-if">"I'm new to agents, or I've only used frameworks."</span>
+          <span class="pt-goal-go">Path 01 · Building Single Agents</span>
+        </a>
+        <a class="pt-goal" href="#path-02" data-path="p2">
+          <span class="pt-goal-if">"I want my agent to use real tools, codebases and computers."</span>
+          <span class="pt-goal-go">Path 02 · Tools, Protocols &amp; Computer Use</span>
+        </a>
+        <a class="pt-goal" href="#path-03" data-path="p3">
+          <span class="pt-goal-if">"One agent isn't enough for my task."</span>
+          <span class="pt-goal-go">Path 03 · Multi-Agent Systems</span>
+        </a>
+        <a class="pt-goal" href="#path-04" data-path="p4">
+          <span class="pt-goal-if">"I'm putting an agent in front of real users."</span>
+          <span class="pt-goal-go">Path 04 · Reliable Agents in Production</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= START: PHASE 00 ================= -->
+    <section class="section container pt-path pt-endpoint" id="start" data-phases="0" data-path="start" aria-labelledby="startTitle">
+      <header class="pt-path-head">
+        <p class="pt-path-tag">Before any path</p>
+        <h2 class="pt-path-name" id="startTitle">Station 00 · Set up the workshop</h2>
+        <p class="pt-path-promise">A dev environment, a local and a hosted model, raw HTTP calls, streaming and tracing, all wired up before you write an agent. Skip it only if you already call model APIs over raw HTTP and trace your calls.</p>
+        <p class="pt-path-stats" data-path-stats></p>
+      </header>
+      <ol class="pt-phases" data-phase-list></ol>
+    </section>
+
+    <!-- ================= PATH 01 ================= -->
+    <section class="section container pt-path" id="path-01" data-phases="1,2,3,4,5,6" data-path="p1" aria-labelledby="p1Title">
+      <header class="pt-path-head">
+        <p class="pt-path-tag"><i class="pt-swatch p1"></i>Path 01 · Phases 01–06 · the trunk</p>
+        <h2 class="pt-path-name" id="p1Title">Building Single Agents</h2>
+        <p class="pt-path-promise">One agent that actually finishes the job. You start from what a model really returns and end with an agent that plans, remembers and retrieves, every piece written by hand first. Everything after this path builds on it.</p>
+        <p class="pt-path-stats" data-path-stats></p>
+      </header>
+
+      <div class="pt-path-body">
+        <figure class="pt-flow" aria-labelledby="p1FlowCap">
+          <svg viewBox="0 0 440 230" data-flow="p1" role="img" aria-label="The agent loop: a task goes to the model, the model calls tools, the result is observed and returned to the model, and the loop repeats until the model answers.">
+            <defs><marker id="arP1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" class="fl-arrow"/></marker></defs>
+            <path class="fl-edge" data-edge="task>model" d="M94 115 C132 115 132 52 170 52" marker-end="url(#arP1)"/>
+            <path class="fl-edge" data-edge="model>tool" d="M270 40 C330 40 378 55 378 95" marker-end="url(#arP1)"/>
+            <path class="fl-edge" data-edge="tool>observe" d="M378 135 C378 175 330 190 270 190" marker-end="url(#arP1)"/>
+            <path class="fl-edge" data-edge="observe>model" d="M220 170 L220 60" marker-end="url(#arP1)"/>
+            <path class="fl-edge" data-edge="model>answer" d="M170 34 L94 34" marker-end="url(#arP1)"/>
+            <g class="fl-node" data-node="answer"><rect x="14" y="14" width="80" height="40"/><text x="54" y="38">Answer</text></g>
+            <g class="fl-node" data-node="task"><rect x="14" y="95" width="80" height="40"/><text x="54" y="119">Task</text></g>
+            <g class="fl-node" data-node="model"><rect x="170" y="20" width="100" height="40"/><text x="220" y="44">Model</text></g>
+            <g class="fl-node" data-node="tool"><rect x="330" y="95" width="96" height="40"/><text x="378" y="119">Tools</text></g>
+            <g class="fl-node" data-node="observe"><rect x="170" y="170" width="100" height="40"/><text x="220" y="194">Observe</text></g>
+            <text class="fl-counter" x="430" y="222" data-flow-counter></text>
+          </svg>
+          <figcaption class="pt-flow-cap" id="p1FlowCap"><span class="pt-flow-label">How it works · the agent loop</span><span data-flow-caption>A task goes in; the model calls tools until it can answer.</span></figcaption>
+        </figure>
+
+        <div class="pt-detail">
+          <h3>You'll build</h3>
+          <ul class="pt-build">
+            <li>Structured output you can parse and validate with schemas, and the token and cost math behind every call</li>
+            <li>Tool schemas, a dispatcher, and errors fed back to the model as observations instead of crashes</li>
+            <li>The agent loop in 120 lines, then ReAct, stop conditions, retries, interrupts and step budgets</li>
+            <li>Embeddings from scratch, a vector store in 80 lines, summaries and context compaction</li>
+            <li>Retrieval as a tool the agent decides to call, with hybrid search, reranking and self-correction</li>
+            <li>Plan-and-execute, task trees, reflection and verifiers, and when not to plan at all</li>
+          </ul>
+          <h3>You'll be able to</h3>
+          <ul class="pt-outcomes">
+            <li>Explain what an agent is without a framework: a loop, a model and a toolbox</li>
+            <li>Debug a stuck loop, a malformed tool call or a context that's filling up</li>
+            <li>Decide what an agent should remember, retrieve or plan, and what it shouldn't</li>
+          </ul>
+          <p class="pt-prereq"><strong>Before you start:</strong> Phase 00, or equivalent experience calling a model API.</p>
+          <div class="pt-actions">
+            <a class="btn btn--primary" href="#" data-path-continue>Start Path 01</a>
+            <a class="btn btn--quiet" href="/interviews/?card=agent-loop">Practice: agent loop interviews →</a>
+          </div>
+        </div>
+      </div>
+      <ol class="pt-phases" data-phase-list></ol>
+    </section>
+
+    <!-- ================= PATH 02 ================= -->
+    <section class="section container pt-path" id="path-02" data-phases="7,10" data-path="p2" aria-labelledby="p2Title">
+      <header class="pt-path-head">
+        <p class="pt-path-tag"><i class="pt-swatch p2"></i>Path 02 · Phases 07 · 10 · branch</p>
+        <h2 class="pt-path-name" id="p2Title">Tools, Protocols &amp; Computer Use</h2>
+        <p class="pt-path-promise">Agents that plug into real systems. You implement the Model Context Protocol from the wire up, then build agents that edit files, run tests, drive browsers and terminals, and click through apps that have no API.</p>
+        <p class="pt-path-stats" data-path-stats></p>
+      </header>
+
+      <div class="pt-path-body">
+        <figure class="pt-flow" aria-labelledby="p2FlowCap">
+          <svg viewBox="0 0 440 230" data-flow="p2" role="img" aria-label="Model Context Protocol: an MCP client discovers tools from two servers, gives them to the model, and routes the model's tool calls to the right server over JSON-RPC.">
+            <defs><marker id="arP2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" class="fl-arrow"/></marker></defs>
+            <path class="fl-edge" data-edge="model>client" d="M94 108 L160 108" marker-end="url(#arP2)"/>
+            <path class="fl-edge" data-edge="client>model" d="M160 122 L94 122" marker-end="url(#arP2)"/>
+            <path class="fl-edge" data-edge="client>files" d="M235 95 C235 55 280 34 320 34" marker-end="url(#arP2)"/>
+            <path class="fl-edge" data-edge="files>client" d="M320 48 C290 48 258 70 258 95" marker-end="url(#arP2)"/>
+            <path class="fl-edge" data-edge="client>web" d="M235 135 C235 175 280 196 320 196" marker-end="url(#arP2)"/>
+            <path class="fl-edge" data-edge="web>client" d="M320 182 C290 182 258 160 258 135" marker-end="url(#arP2)"/>
+            <g class="fl-node" data-node="model"><rect x="14" y="95" width="80" height="40"/><text x="54" y="119">Model</text></g>
+            <g class="fl-node" data-node="client"><rect x="160" y="95" width="110" height="40"/><text x="215" y="119">MCP client</text></g>
+            <g class="fl-node" data-node="files"><rect x="320" y="20" width="108" height="40"/><text x="374" y="38">Files server</text><text class="fl-sub" x="374" y="51">stdio</text></g>
+            <g class="fl-node" data-node="web"><rect x="320" y="170" width="108" height="40"/><text x="374" y="188">Web server</text><text class="fl-sub" x="374" y="201">http + auth</text></g>
+            <text class="fl-counter" x="430" y="226" data-flow-counter></text>
+          </svg>
+          <figcaption class="pt-flow-cap" id="p2FlowCap"><span class="pt-flow-label">How it works · MCP</span><span data-flow-caption>One client, many servers, one tool list for the model.</span></figcaption>
+        </figure>
+
+        <div class="pt-detail">
+          <h3>You'll build</h3>
+          <ul class="pt-build">
+            <li>An MCP server and an MCP client from scratch, speaking JSON-RPC over stdio</li>
+            <li>Streamable HTTP transport, auth for remote servers, and composing many servers safely</li>
+            <li>File read, edit and search tools with the guards real coding agents use</li>
+            <li>Code execution in a sandbox, and test-driven loops the agent can't game</li>
+            <li>Browser agents on accessibility snapshots, and computer use from screenshots to clicks</li>
+            <li>Repository maps, long-horizon task harnesses, and a mini coding agent of your own</li>
+          </ul>
+          <h3>You'll be able to</h3>
+          <ul class="pt-outcomes">
+            <li>Expose any system to any MCP-capable agent, and judge third-party servers</li>
+            <li>Build a coding agent whose "done" means tests passed after its last edit</li>
+            <li>Choose between DOM snapshots and screenshots, and contain page injections</li>
+          </ul>
+          <p class="pt-prereq"><strong>Before you start:</strong> Path 01, especially tool use and the agent loop. A couple of Phase 10 lessons use agent SDKs from Phase 09.</p>
+          <div class="pt-actions">
+            <a class="btn btn--primary" href="#" data-path-continue>Start Path 02</a>
+            <a class="btn btn--quiet" href="/interviews/?card=coding-agents">Practice: coding agent interviews →</a>
+          </div>
+        </div>
+      </div>
+      <ol class="pt-phases" data-phase-list></ol>
+    </section>
+
+    <!-- ================= PATH 03 ================= -->
+    <section class="section container pt-path" id="path-03" data-phases="8,9" data-path="p3" aria-labelledby="p3Title">
+      <header class="pt-path-head">
+        <p class="pt-path-tag"><i class="pt-swatch p3"></i>Path 03 · Phases 08–09 · branch</p>
+        <h2 class="pt-path-name" id="p3Title">Multi-Agent Systems</h2>
+        <p class="pt-path-promise">When one agent isn't enough, and when it is. You build orchestrators, handoffs, supervisors and blackboards by hand, measure what coordination costs, then rebuild the same loop in the frameworks that package these patterns.</p>
+        <p class="pt-path-stats" data-path-stats></p>
+      </header>
+
+      <div class="pt-path-body">
+        <figure class="pt-flow" aria-labelledby="p3FlowCap">
+          <svg viewBox="0 0 520 230" data-flow="p3" role="img" aria-label="Orchestrator and workers: the orchestrator fans a task out to three workers in parallel, their summaries are merged and checked, then answered.">
+            <defs><marker id="arP3" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" class="fl-arrow"/></marker></defs>
+            <path class="fl-edge" data-edge="task>orch" d="M64 115 L84 115" marker-end="url(#arP3)"/>
+            <path class="fl-edge" data-edge="orch>w1" d="M150 97 C150 50 180 32 214 32" marker-end="url(#arP3)"/>
+            <path class="fl-edge" data-edge="orch>w2" d="M184 115 L214 115" marker-end="url(#arP3)"/>
+            <path class="fl-edge" data-edge="orch>w3" d="M150 133 C150 180 180 198 214 198" marker-end="url(#arP3)"/>
+            <path class="fl-edge" data-edge="w1>merge" d="M298 32 C350 32 378 60 378 97" marker-end="url(#arP3)"/>
+            <path class="fl-edge" data-edge="w2>merge" d="M298 115 L330 115" marker-end="url(#arP3)"/>
+            <path class="fl-edge" data-edge="w3>merge" d="M298 198 C350 198 378 170 378 133" marker-end="url(#arP3)"/>
+            <path class="fl-edge" data-edge="merge>answer" d="M426 115 L446 115" marker-end="url(#arP3)"/>
+            <g class="fl-node" data-node="task"><rect x="8" y="97" width="56" height="36"/><text x="36" y="119">Task</text></g>
+            <g class="fl-node" data-node="orch"><rect x="84" y="97" width="100" height="36"/><text x="134" y="119">Orchestrator</text></g>
+            <g class="fl-node" data-node="w1"><rect x="214" y="14" width="84" height="36"/><text x="256" y="36">Worker A</text></g>
+            <g class="fl-node" data-node="w2"><rect x="214" y="97" width="84" height="36"/><text x="256" y="119">Worker B</text></g>
+            <g class="fl-node" data-node="w3"><rect x="214" y="180" width="84" height="36"/><text x="256" y="202">Worker C</text></g>
+            <g class="fl-node" data-node="merge"><rect x="330" y="97" width="96" height="36"/><text x="378" y="119">Merge + check</text></g>
+            <g class="fl-node" data-node="answer"><rect x="446" y="97" width="66" height="36"/><text x="479" y="119">Answer</text></g>
+            <text class="fl-counter" x="510" y="226" data-flow-counter></text>
+          </svg>
+          <figcaption class="pt-flow-cap" id="p3FlowCap"><span class="pt-flow-label">How it works · fan-out, fan-in</span><span data-flow-caption>Split, work in parallel, merge, check.</span></figcaption>
+        </figure>
+
+        <div class="pt-detail">
+          <h3>You'll build</h3>
+          <ul class="pt-build">
+            <li>Orchestrator–worker, handoffs and supervisor hierarchies, by hand</li>
+            <li>Shared blackboards, message passing and mailboxes, debate and critique</li>
+            <li>Parallel fan-out and fan-in, and agent-to-agent messaging with A2A</li>
+            <li>The same loop in LangGraph, the OpenAI Agents SDK, the Claude Agent SDK, CrewAI, AutoGen, LlamaIndex and Pydantic AI</li>
+            <li>A port between frameworks, so you know what each one actually does for you</li>
+          </ul>
+          <h3>You'll be able to</h3>
+          <ul class="pt-outcomes">
+            <li>Tell when one agent with better tools beats five agents</li>
+            <li>Estimate the cost of coordination and spot the failure modes of swarms</li>
+            <li>Choose a framework, or skip one, with reasons</li>
+          </ul>
+          <p class="pt-prereq"><strong>Before you start:</strong> Path 01, especially the agent loop and memory. Phase 09 touches MCP once.</p>
+          <div class="pt-actions">
+            <a class="btn btn--primary" href="#" data-path-continue>Start Path 03</a>
+            <a class="btn btn--quiet" href="/interviews/?card=planning-multi-agent">Practice: multi-agent interviews →</a>
+          </div>
+        </div>
+      </div>
+      <ol class="pt-phases" data-phase-list></ol>
+    </section>
+
+    <!-- ================= PATH 04 ================= -->
+    <section class="section container pt-path" id="path-04" data-phases="11,12,13,14" data-path="p4" aria-labelledby="p4Title">
+      <header class="pt-path-head">
+        <p class="pt-path-tag"><i class="pt-swatch p4"></i>Path 04 · Phases 11–14 · branch</p>
+        <h2 class="pt-path-name" id="p4Title">Reliable Agents in Production</h2>
+        <p class="pt-path-promise">Agents people can trust with real work. You measure them with evals and traces, contain them with guardrails and sandboxes, keep them running through crashes, outages and rate limits, and give users interfaces that show the work.</p>
+        <p class="pt-path-stats" data-path-stats></p>
+      </header>
+
+      <div class="pt-path-body">
+        <figure class="pt-flow" aria-labelledby="p4FlowCap">
+          <svg viewBox="0 0 520 230" data-flow="p4" role="img" aria-label="The release cycle: a change passes evals and guardrails, is deployed, is traced in production, and failures become new eval cases.">
+            <defs><marker id="arP4" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8z" class="fl-arrow"/></marker></defs>
+            <path class="fl-edge" data-edge="change>evals" d="M61 97 C61 50 110 42 150 42" marker-end="url(#arP4)"/>
+            <path class="fl-edge" data-edge="evals>guard" d="M246 42 L300 42" marker-end="url(#arP4)"/>
+            <path class="fl-edge" data-edge="guard>deploy" d="M410 42 C459 42 459 70 459 97" marker-end="url(#arP4)"/>
+            <path class="fl-edge" data-edge="deploy>traces" d="M459 133 C459 175 420 188 378 188" marker-end="url(#arP4)"/>
+            <path class="fl-edge" data-edge="traces>evals" d="M282 188 C220 188 198 120 198 60" marker-end="url(#arP4)"/>
+            <g class="fl-node" data-node="change"><rect x="16" y="97" width="90" height="36"/><text x="61" y="119">Change</text></g>
+            <g class="fl-node" data-node="evals"><rect x="150" y="24" width="96" height="36"/><text x="198" y="46">Evals</text></g>
+            <g class="fl-node" data-node="guard"><rect x="300" y="24" width="110" height="36"/><text x="355" y="46">Guardrails</text></g>
+            <g class="fl-node" data-node="deploy"><rect x="414" y="97" width="90" height="36"/><text x="459" y="119">Deploy</text></g>
+            <g class="fl-node" data-node="traces"><rect x="282" y="170" width="96" height="36"/><text x="330" y="192">Traces</text></g>
+            <text class="fl-counter" x="510" y="226" data-flow-counter></text>
+          </svg>
+          <figcaption class="pt-flow-cap" id="p4FlowCap"><span class="pt-flow-label">How it works · the release cycle</span><span data-flow-caption>Change, gate, bound, ship, observe, learn.</span></figcaption>
+        </figure>
+
+        <div class="pt-detail">
+          <h3>You'll build</h3>
+          <ul class="pt-build">
+            <li>Golden task sets, trajectory evals, careful LLM judges and your own eval harness</li>
+            <li>OpenTelemetry traces, replay and regression tests from real traffic</li>
+            <li>A threat model, prompt-injection defences, least-privilege tools, container sandboxes, permissions and audit logs</li>
+            <li>Durable execution, queues and workers, prompt caching, routing with fallbacks, versioned prompts and tools, incident playbooks</li>
+            <li>Streaming step views, approvals with honest undo, background notifications and trust signals</li>
+          </ul>
+          <h3>You'll be able to</h3>
+          <ul class="pt-outcomes">
+            <li>Say whether a change made the agent better, with evidence</li>
+            <li>Bound what an agent can do when it's fooled, not just hope it isn't</li>
+            <li>Run agents that survive restarts, outages and bursts, and recover from incidents</li>
+          </ul>
+          <p class="pt-prereq"><strong>Before you start:</strong> Path 01. Phases 11–12 use the coding agent from Phase 10 in a few lessons, so Path 02 first makes this smoothest.</p>
+          <div class="pt-actions">
+            <a class="btn btn--primary" href="#" data-path-continue>Start Path 04</a>
+            <a class="btn btn--quiet" href="/interviews/?card=production">Practice: production interviews →</a>
+          </div>
+        </div>
+      </div>
+      <ol class="pt-phases" data-phase-list></ol>
+    </section>
+
+    <!-- ================= FINISH: CAPSTONE ================= -->
+    <section class="section container pt-path pt-endpoint" id="finish" data-phases="15" data-path="finish" aria-labelledby="finishTitle">
+      <header class="pt-path-head">
+        <p class="pt-path-tag">Where every branch ends</p>
+        <h2 class="pt-path-name" id="finishTitle">Station 15 · The capstone</h2>
+        <p class="pt-path-promise">Everything at once: a loop and tool registry, a memory and context manager, an MCP client, subagents, permissions and a sandbox, evals and traces, shipped as a CLI with docs. It draws on lessons from every path, so the more branches you've taken, the more of it you'll recognise.</p>
+        <p class="pt-path-stats" data-path-stats></p>
+      </header>
+      <ol class="pt-phases" data-phase-list></ol>
+      <div class="pt-actions pt-actions--end">
+        <a class="btn btn--primary" href="#" data-path-continue>Open the capstone</a>
+        <a class="btn" href="/interviews/">All interview questions</a>
+        <a class="btn btn--quiet" href="/#contents">Back to the full contents</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p>© 2026 · <span data-maintainer>Ramakrushna Mohapatra</span> · MIT · free forever</p>
+        <div class="footer-socials" data-socials="inline" aria-label="Social profiles"></div>
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/#contents">Contents</a>
+        <a href="/interviews/">Interviews</a>
+        <a href="#" data-repo-link target="_blank" rel="noopener">GitHub</a>
+        <a href="#" data-repo-link="/issues/new/choose" target="_blank" rel="noopener">Report</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/data.js?v=3"></script>
+  <script src="/assets/common.js?v=5"></script>
+  <script src="/assets/paths.js?v=1"></script>
+</body>
+</html>

@@ -261,6 +261,7 @@ write('site/robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${cur.site}sitemap
 write('site/sitemap.xml',
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   [`  <url><loc>${cur.site}</loc><priority>1.0</priority></url>`,
+    ...(exists('site/paths/index.html') ? [`  <url><loc>${cur.site}paths/</loc><priority>0.9</priority></url>`] : []),
     ...all.filter((x) => x.l.published).map((x) => `  <url><loc>${lessonUrl(x.l)}</loc><priority>0.8</priority></url>`),
     ...(interviews.length ? [`  <url><loc>${cur.site}interviews/</loc><priority>0.9</priority></url>`] : []),
     ...interviews.map((q) => `  <url><loc>${q.url}</loc><priority>0.6</priority></url>`)].join('\n') +
