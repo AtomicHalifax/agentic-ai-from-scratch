@@ -136,7 +136,7 @@ The first version of the naive scenario showed no crash at all: the crash point 
 python3 -m unittest -v
 ```
 
-The last test runs all four scenarios as real subprocesses.
+`test_crashes_in_real_processes` runs all four scenarios as real subprocesses.
 
 ## Use It
 
@@ -158,7 +158,29 @@ Check how your framework records model calls before relying on it. If it records
 1. **Easy.** Add a `journal show run-991` command that prints each step's name, a short output, and whether it was replayed or executed in the last attempt.
 2. **Medium.** Make the email step exactly-once with the **outbox pattern**: the step writes "email pending" to the database in the same transaction as the journal entry, and a separate sender delivers outbox rows and marks them sent.
 3. **Medium.** Change the scripted model between attempt 1 and attempt 2 so that it asks for a different refund amount. Confirm that `NonDeterminism` stops the run, and write down how you would migrate an in-flight run to new code.
-4. **Hard.** Add a timer step, `journal.sleep("wait-for-approval", hours=24)`, that records a wake-up time instead of sleeping, and a scheduler that resumes runs whose time has come. That's how durable agents wait for humans.
+4. **Medium. Recover a notification after a timeout.** Read `run_notification`, predict what
+   happens on restart, then extend the test. The simulated provider accepts `notice-991`, and
+   the client times out waiting for the response. A timeout alone cannot tell you whether the
+   provider accepted the message. This is the same at-least-once problem as the email step:
+   the notification API has no idempotency keys, so an automatic retry can send twice.
+   Follow how the code saves `uncertain` before sending and reuses the reference for lookup.
+   The simulated provider records every send call.
+
+   | Lookup after restart | Saved status | Next action |
+   |----------------------|--------------|-------------|
+   | Confirms acceptance | `accepted` | Record acceptance. Delivery is a separate outcome. |
+   | Unavailable or inconclusive | `uncertain` | Set `needs_review` for human review. |
+
+   Before running the test, predict the saved status and send count for each lookup result. Then run
+   `python3 -m unittest -v test_main.NotificationTests` from `code/`. The first Python process
+   sends the notification and exits after the timeout. A different process resumes from the same
+   SQLite file and checks that the provider received exactly one send.
+
+   Extend the test with one more restart after the inconclusive lookup. This time, let the provider
+   confirm acceptance. Check that the outcome becomes `accepted`, the review flag clears, and the
+   send count stays at one. Then explain what the agent would do if the first process stopped
+   after saving `uncertain` but before making the send call.
+5. **Hard.** Add a timer step, `journal.sleep("wait-for-approval", hours=24)`, that records a wake-up time instead of sleeping, and a scheduler that resumes runs whose time has come. That's how durable agents wait for humans.
 
 ## Key Terms
 
