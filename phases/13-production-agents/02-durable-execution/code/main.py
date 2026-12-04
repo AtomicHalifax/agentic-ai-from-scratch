@@ -34,7 +34,10 @@ class World:
             CREATE TABLE IF NOT EXISTS refunds (id INTEGER PRIMARY KEY, order_id TEXT, amount REAL, idem_key TEXT UNIQUE);
             CREATE TABLE IF NOT EXISTS emails (id INTEGER PRIMARY KEY, to_addr TEXT, body TEXT);
             CREATE TABLE IF NOT EXISTS model_calls (id INTEGER PRIMARY KEY);
-            CREATE TABLE IF NOT EXISTS notification_sends (reference TEXT, body TEXT);""")
+            CREATE TABLE IF NOT EXISTS notification_sends (reference TEXT, body TEXT);
+            CREATE TABLE IF NOT EXISTS notifications (
+                reference TEXT PRIMARY KEY, status TEXT NOT NULL, needs_review INTEGER NOT NULL
+            );""")
 
     def refund(self, order_id: str, amount: float, idem_key: str | None = None) -> str:
         if idem_key:
@@ -76,9 +79,6 @@ def run_notification(
 ) -> tuple[str, bool]:
     """Resume a notification by reference and return (status, needs_review)."""
     db = world.db
-    db.execute("""CREATE TABLE IF NOT EXISTS notifications (
-        reference TEXT PRIMARY KEY, status TEXT NOT NULL, needs_review INTEGER NOT NULL
-    )""")
     with db:
         inserted = db.execute(
             "INSERT INTO notifications VALUES (?, 'uncertain', 0) ON CONFLICT (reference) DO NOTHING",
